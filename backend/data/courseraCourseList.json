@@ -1,0 +1,3128 @@
+{
+    "3-Axis Machining with Autodesk Fusion 360 (Autodesk)": {
+        "link": "https://coursera.org/learn/3-axis-machining-autodesk-fusion-360"
+    },
+    "3D CAD Application (National Taiwan University)": {
+        "link": "https://coursera.org/learn/3d-cad-application"
+    },
+    "3D CAD Fundamental (National Taiwan University)": {
+        "link": "https://coursera.org/learn/3d-cad-fundamental"
+    },
+    "3D Data Visualization for Science Communication (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/data-visualization-science-communication"
+    },
+    "3D Graphics in Android: Sensors and VR (Imperial College London)": {
+        "link": "https://coursera.org/learn/3d-graphics-android-sensors-vr"
+    },
+    "FPGA computing systems: Background knowledge and introductory materials (Politecnico di Milano)": {
+        "link": "https://coursera.org/learn/fpga-intro"
+    },
+    "IntelÂ® Network Academy - Network Transformation 101 (Intel)": {
+        "link": "https://coursera.org/learn/network-transformation-101"
+    },
+    "Modernizing Data Lakes and Data Warehouses with GCP (Google Cloud)": {
+        "link": "https://coursera.org/learn/data-lakes-data-warehouses-gcp"
+    },
+    "System Administration and IT Infrastructure Services (Google)": {
+        "link": "https://coursera.org/learn/system-administration-it-infrastructure-services"
+    },
+    "3D Interaction Design in Virtual Reality (University of London, Goldsmiths, University of London)": {
+        "link": "https://coursera.org/learn/3d-interaction-design-virtual-reality"
+    },
+    "3D Interactions and Navigation (Unity)": {
+        "link": "https://coursera.org/learn/3d-interactions-and-navigation"
+    },
+    "3D Model Creation with Autodesk Fusion 360 (Autodesk)": {
+        "link": "https://coursera.org/learn/3d-model-creation-fusion-360"
+    },
+    "3D Models for Virtual Reality (University of London, Goldsmiths, University of London)": {
+        "link": "https://coursera.org/learn/3d-models-virtual-reality"
+    },
+    "3D Printing Applications (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/3d-printing-applications"
+    },
+    "3D Printing Hardware (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/3d-print-hardware"
+    },
+    "3D Printing Software (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/3d-printing-software"
+    },
+    "A Circular Economy of Metals: Towards a Sustainable Societal Metabolism (Universiteit Leiden)": {
+        "link": "https://coursera.org/learn/circular-economy-metals"
+    },
+    "A Complete Reinforcement Learning System (Capstone) (University of Alberta, Alberta Machine Intelligence Institute)": {
+        "link": "https://coursera.org/learn/complete-reinforcement-learning-system"
+    },
+    "A Crash Course in Causality:  Inferring Causal Effects from Observational Data (University of Pennsylvania)": {
+        "link": "https://coursera.org/learn/crash-course-in-causality"
+    },
+    "A Crash Course in Data Science (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/data-science-course"
+    },
+    "A Scientific Approach to Innovation Management (UniversitÃ  Bocconi)": {
+        "link": "https://coursera.org/learn/scientific-approach-innovation-management"
+    },
+    "AI Capstone Project with Deep Learning (IBM)": {
+        "link": "https://coursera.org/learn/ai-deep-learning-capstone"
+    },
+    "AI For Everyone (deeplearning.ai)": {
+        "link": "https://coursera.org/learn/ai-for-everyone"
+    },
+    "AI Workflow: AI in Production (IBM)": {
+        "link": "https://coursera.org/learn/ibm-ai-workflow-ai-production"
+    },
+    "AI Workflow: Business Priorities and Data Ingestion (IBM)": {
+        "link": "https://coursera.org/learn/ibm-ai-workflow-business-priorities-data-ingestion"
+    },
+    "AI Workflow: Data Analysis and Hypothesis Testing (IBM)": {
+        "link": "https://coursera.org/learn/ibm-ai-workflow-data-analysis-hypothesis-testing"
+    },
+    "AI Workflow: Enterprise Model Deployment (IBM)": {
+        "link": "https://coursera.org/learn/ibm-ai-workflow-machine-learning-model-deployment"
+    },
+    "AI Workflow: Feature Engineering and Bias Detection (IBM)": {
+        "link": "https://coursera.org/learn/ibm-ai-workflow-feature-engineering-bias-detection"
+    },
+    "API Design and Fundamentals of Google Cloud's Apigee API Platform (Google Cloud)": {
+        "link": "https://coursera.org/learn/api-design-apigee-gcp"
+    },
+    "API Development on Google Cloud's Apigee API Platform (Google Cloud)": {
+        "link": "https://coursera.org/learn/api-development-apigee-gcp"
+    },
+    "API Security on Google Cloud's Apigee API Platform (Google Cloud)": {
+        "link": "https://coursera.org/learn/api-security-apigee-gcp"
+    },
+    "AR (Augmented Reality) & Video Streaming Services Emerging Technologies (Yonsei University)": {
+        "link": "https://coursera.org/learn/ar-technologies-video-streaming"
+    },
+    "AWS Computer Vision: Getting Started with GluonCV (Amazon Web Services)": {
+        "link": "https://coursera.org/learn/aws-computer-vision-gluoncv"
+    },
+    "AWS Fundamentals: Building Serverless Applications (Amazon Web Services)": {
+        "link": "https://coursera.org/learn/aws-fundamentals-building-serverless-applications"
+    },
+    "AWS Fundamentals: Going Cloud-Native (Amazon Web Services)": {
+        "link": "https://coursera.org/learn/aws-fundamentals-going-cloud-native"
+    },
+    "AWS Fundamentals: Migrating to the Cloud (Amazon Web Services)": {
+        "link": "https://coursera.org/learn/aws-fundamentals-cloud-migration"
+    },
+    "Abstraction, Problem Decomposition, and Functions (University of Colorado System)": {
+        "link": "https://coursera.org/learn/abstraction-problem-decomposition-functions"
+    },
+    "Addressing Large Hadron Collider Challenges by Machine Learning (National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/hadron-collider-machine-learning"
+    },
+    "AdministraciÃ³n de Proyectos Project (TecnolÃ³gico de Monterrey, University of California, Irvine)": {
+        "link": "https://coursera.org/learn/administracion-de-proyectos-capstone"
+    },
+    "Advanced Algorithms and Complexity (University of California San Diego, National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/advanced-algorithms-and-complexity"
+    },
+    "Advanced App Development in Android Capstone (Imperial College London)": {
+        "link": "https://coursera.org/learn/aada-capstone"
+    },
+    "Advanced Converter Control Techniques (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/current-control"
+    },
+    "Advanced Data Science Capstone (IBM)": {
+        "link": "https://coursera.org/learn/advanced-data-science-capstone"
+    },
+    "Advanced Data Structures in Java (University of California San Diego)": {
+        "link": "https://coursera.org/learn/advanced-data-structures"
+    },
+    "Advanced Deployment Scenarios with TensorFlow (deeplearning.ai)": {
+        "link": "https://coursera.org/learn/advanced-deployment-scenarios-tensorflow"
+    },
+    "Advanced Engineering Systems in Motion: Dynamics of Three Dimensional (3D) Motion (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/motion-and-kinetics"
+    },
+    "Advanced Linear Models for Data Science 1: Least Squares (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/linear-models"
+    },
+    "Advanced Linear Models for Data Science 2: Statistical Linear Models (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/linear-models-2"
+    },
+    "Advanced Machine Learning and Signal Processing (IBM)": {
+        "link": "https://coursera.org/learn/advanced-machine-learning-signal-processing"
+    },
+    "Advanced Manufacturing Enterprise (University at Buffalo, The State University of New York)": {
+        "link": "https://coursera.org/learn/advanced-manufacturing-enterprise"
+    },
+    "Advanced Manufacturing Process Analysis (University at Buffalo, The State University of New York)": {
+        "link": "https://coursera.org/learn/advanced-manufacturing-process-analysis"
+    },
+    "Advanced Modeling for Discrete Optimization (The University of Melbourne, The Chinese University of Hong Kong)": {
+        "link": "https://coursera.org/learn/advanced-modeling"
+    },
+    "Advanced System Security Topics (University of Colorado System)": {
+        "link": "https://coursera.org/learn/advanced-system-security-topics"
+    },
+    "Agile Development in Practice (Project-centered Course) (University of Virginia)": {
+        "link": "https://coursera.org/learn/uva-darden-agile-development-capstone"
+    },
+    "Agile Planning for Software Products (University of Alberta)": {
+        "link": "https://coursera.org/learn/agile-planning-for-software-products"
+    },
+    "Agile Software Development (University of Minnesota)": {
+        "link": "https://coursera.org/learn/agile-software-development"
+    },
+    "Algorithmic Thinking (Part 1) (Rice University)": {
+        "link": "https://coursera.org/learn/algorithmic-thinking-1"
+    },
+    "Algorithmic Thinking (Part 2) (Rice University)": {
+        "link": "https://coursera.org/learn/algorithmic-thinking-2"
+    },
+    "Algorithmic Toolbox (University of California San Diego, National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/algorithmic-toolbox"
+    },
+    "Algorithms for DNA Sequencing (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/dna-sequencing"
+    },
+    "Algorithms on Graphs (University of California San Diego, National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/algorithms-on-graphs"
+    },
+    "Algorithms on Strings (University of California San Diego, National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/algorithms-on-strings"
+    },
+    "Algorithms, Data Collection, and Starting to Code (University of Colorado System)": {
+        "link": "https://coursera.org/learn/algorithms-data-collection-code"
+    },
+    "Algorithms, Part I (Princeton University)": {
+        "link": "https://coursera.org/learn/algorithms-part1"
+    },
+    "Algorithms, Part II (Princeton University)": {
+        "link": "https://coursera.org/learn/algorithms-part2"
+    },
+    "An Introduction to Accessibility and Inclusive Design (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/accessibility"
+    },
+    "An Introduction to Interactive Programming in Python (Part 1) (Rice University)": {
+        "link": "https://coursera.org/learn/interactive-python-1"
+    },
+    "An Introduction to Interactive Programming in Python (Part 2) (Rice University)": {
+        "link": "https://coursera.org/learn/interactive-python-2"
+    },
+    "An Introduction to Practical Deep Learning (Intel)": {
+        "link": "https://coursera.org/learn/intro-practical-deep-learning"
+    },
+    "Analyse numÃ©rique pour ingÃ©nieurs (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/analyse-numerique"
+    },
+    "Analysis of Algorithms (Princeton University)": {
+        "link": "https://coursera.org/learn/analysis-of-algorithms"
+    },
+    "Analytic Combinatorics (Princeton University)": {
+        "link": "https://coursera.org/learn/analytic-combinatorics"
+    },
+    "Analyzing Big Data with SQL (Cloudera)": {
+        "link": "https://coursera.org/learn/cloudera-big-data-analysis-sql-queries"
+    },
+    "Android App Components - Intents, Activities, and Broadcast Receivers (Vanderbilt University)": {
+        "link": "https://coursera.org/learn/androidapps"
+    },
+    "Android App Components - Services, Local IPC, and Content Providers (Vanderbilt University)": {
+        "link": "https://coursera.org/learn/androidapps-2"
+    },
+    "Android Graphics with OpenGL ES (Imperial College London)": {
+        "link": "https://coursera.org/learn/android-graphics-opengl-es"
+    },
+    "AnÃ¡lisis de Sistemas de Transporte (Pontificia Universidad CatÃ³lica de Chile)": {
+        "link": "https://coursera.org/learn/analisis-sistemas-de-transporte"
+    },
+    "App Deployment, Debugging, and Performance (Google Cloud)": {
+        "link": "https://coursera.org/learn/app-deployment-debugging-performance"
+    },
+    "App Design and Development for iOS (University of Toronto)": {
+        "link": "https://coursera.org/learn/ios-app-design-development"
+    },
+    "Application Systems Programming (Unity)": {
+        "link": "https://coursera.org/learn/application-systems-programming"
+    },
+    "Application of AI, InsurTech, and Real Estate Technology (University of Pennsylvania)": {
+        "link": "https://coursera.org/learn/wharton-ai-application-insurtech-real-estate-technology"
+    },
+    "Applications in Engineering Mechanics (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/engineering-mechanics-statics-2"
+    },
+    "Applied AI with DeepLearning (IBM)": {
+        "link": "https://coursera.org/learn/ai"
+    },
+    "Applied Data Science Capstone (IBM)": {
+        "link": "https://coursera.org/learn/applied-data-science-capstone"
+    },
+    "Applied Machine Learning in Python (University of Michigan)": {
+        "link": "https://coursera.org/learn/python-machine-learning"
+    },
+    "Applied Plotting, Charting & Data Representation in Python (University of Michigan)": {
+        "link": "https://coursera.org/learn/python-plotting"
+    },
+    "Applying Data Analytics in Finance (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/applying-data-analytics-business-in-finance"
+    },
+    "Applying Data Analytics in Marketing (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/applying-data-analytics-business-in-marketing"
+    },
+    "Applying Machine Learning to your Data with GCP (Google Cloud)": {
+        "link": "https://coursera.org/learn/data-insights-gcp-apply-ml"
+    },
+    "Approximation Algorithms (EIT Digital )": {
+        "link": "https://coursera.org/learn/approximation-algorithms"
+    },
+    "Approximation Algorithms Part I (Ãcole normale supÃ©rieure)": {
+        "link": "https://coursera.org/learn/approximation-algorithms-part-1"
+    },
+    "Approximation Algorithms Part II (Ãcole normale supÃ©rieure)": {
+        "link": "https://coursera.org/learn/approximation-algorithms-part-2"
+    },
+    "Architecting Smart IoT Devices (EIT Digital )": {
+        "link": "https://coursera.org/learn/iot-architecture"
+    },
+    "Architecting with Google Kubernetes Engine: Foundations (Google Cloud)": {
+        "link": "https://coursera.org/learn/foundations-google-kubernetes-engine-gke"
+    },
+    "Architecting with Google Kubernetes Engine: Production (Google Cloud)": {
+        "link": "https://coursera.org/learn/deploying-secure-kubernetes-containers-in-production"
+    },
+    "Architecting with Google Kubernetes Engine: Workloads (Google Cloud)": {
+        "link": "https://coursera.org/learn/deploying-workloads-google-kubernetes-engine-gke"
+    },
+    "Arduino y algunas aplicaciones (Universidad Nacional AutÃ³noma de MÃ©xico)": {
+        "link": "https://coursera.org/learn/arduino-aplicaciones"
+    },
+    "Art and Science of Machine Learning (Google Cloud)": {
+        "link": "https://coursera.org/learn/art-science-ml"
+    },
+    "Asset Creation and Management (Unity)": {
+        "link": "https://coursera.org/learn/asset-creation-management"
+    },
+    "AstroTech: The Science and Technology behind Astronomical Discovery (The University of Edinburgh)": {
+        "link": "https://coursera.org/learn/astronomy-technology"
+    },
+    "Asymmetric Cryptography and Key Management (University of Colorado System)": {
+        "link": "https://coursera.org/learn/asymmetric-crypto"
+    },
+    "Audio Signal Processing for Music Applications (Universitat Pompeu Fabra of Barcelona, Stanford University)": {
+        "link": "https://coursera.org/learn/audio-signal-processing"
+    },
+    "Augmented Reality, Virtual Reality, and Mixed Reality: Opportunities and Issues Teach-Out (University of Michigan)": {
+        "link": "https://coursera.org/learn/augmented-reality-virtual-reality-mixed-reality"
+    },
+    "Autodesk Certified Professional: AutoCAD for Design and Drafting Exam Prep (Autodesk)": {
+        "link": "https://coursera.org/learn/autodesk-autocad-design-drafting"
+    },
+    "Autodesk Certified Professional: Civil 3D for Infrastructure Design Exam Prep (Autodesk)": {
+        "link": "https://coursera.org/learn/autodesk-civil-3d-infrastructure-design"
+    },
+    "Autodesk Certified Professional: Inventor for Mechanical Design Exam Prep (Autodesk)": {
+        "link": "https://coursera.org/learn/autodesk-inventor-mechanical-design"
+    },
+    "Autodesk Certified Professional: Revit for Architectural Design Exam Prep (Autodesk)": {
+        "link": "https://coursera.org/learn/autodesk-revit-architectural-design"
+    },
+    "Autodesk Certified Professional: Revit for Structural Design Exam Prep (Autodesk)": {
+        "link": "https://coursera.org/learn/autodesk-revit-for-structural-design-exam-prep"
+    },
+    "Autodesk Fusion 360 Integrated CAD/CAM/CAE (Autodesk)": {
+        "link": "https://coursera.org/learn/fusion-360-integrated-cad-cam-cae"
+    },
+    "Automated Reasoning: Symbolic Model Checking (EIT Digital )": {
+        "link": "https://coursera.org/learn/automated-reasoning-symbolic-model-checking"
+    },
+    "Automated Reasoning: satisfiability (EIT Digital )": {
+        "link": "https://coursera.org/learn/automated-reasoning-sat"
+    },
+    "Automating Real-World Tasks with Python (Google)": {
+        "link": "https://coursera.org/learn/automating-real-world-tasks-python"
+    },
+    "BIM Application for Engineers (National Taiwan University)": {
+        "link": "https://coursera.org/learn/bim-application"
+    },
+    "Basic Cryptography and Programming with Crypto API (University of Colorado System)": {
+        "link": "https://coursera.org/learn/basic-cryptography-and-crypto-api"
+    },
+    "Basic Data Processing and Visualization (University of California San Diego)": {
+        "link": "https://coursera.org/learn/basic-data-processing-visualization-python"
+    },
+    "Basic Elements of Design: Design Principles and Software Overview (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/basic-elements-design"
+    },
+    "Basic Modeling for Discrete Optimization (The University of Melbourne, The Chinese University of Hong Kong)": {
+        "link": "https://coursera.org/learn/basic-modeling"
+    },
+    "Basic Notions in Physics - ×¨×¢××× ××ª ××¨××××× ××¤××××§× (Tel Aviv University)": {
+        "link": "https://coursera.org/learn/physics-intro"
+    },
+    "Basic System Programming on IBM Z (IBM)": {
+        "link": "https://coursera.org/learn/system-programming"
+    },
+    "Battery Pack Balancing and Power Estimation (University of Colorado System)": {
+        "link": "https://coursera.org/learn/battery-pack-balancing-power-estimation"
+    },
+    "Battery State-of-Charge (SOC) Estimation (University of Colorado System)": {
+        "link": "https://coursera.org/learn/battery-state-of-charge"
+    },
+    "Battery State-of-Health (SOH) Estimation (University of Colorado System)": {
+        "link": "https://coursera.org/learn/battery-state-of-health"
+    },
+    "Bayesian Methods for Machine Learning (National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/bayesian-methods-in-machine-learning"
+    },
+    "Bayesian Statistics (Duke University)": {
+        "link": "https://coursera.org/learn/bayesian"
+    },
+    "Bayesian Statistics: Techniques and Models (University of California, Santa Cruz)": {
+        "link": "https://coursera.org/learn/mcmc-bayesian-statistics"
+    },
+    "Big Data - Capstone Project (University of California San Diego)": {
+        "link": "https://coursera.org/learn/big-data-project"
+    },
+    "Big Data Analysis with Scala and Spark (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/scala-spark-big-data"
+    },
+    "Big Data Analysis: Hive, Spark SQL, DataFrames and GraphFrames (Yandex)": {
+        "link": "https://coursera.org/learn/big-data-analysis"
+    },
+    "Big Data Applications: Machine Learning at Scale (Yandex)": {
+        "link": "https://coursera.org/learn/machine-learning-applications-big-data"
+    },
+    "Big Data Emerging Technologies (Yonsei University)": {
+        "link": "https://coursera.org/learn/big-data-emerging-technologies"
+    },
+    "Big Data Essentials: HDFS, MapReduce and Spark RDD (Yandex)": {
+        "link": "https://coursera.org/learn/big-data-essentials"
+    },
+    "Big Data Integration and Processing (University of California San Diego)": {
+        "link": "https://coursera.org/learn/big-data-integration-processing"
+    },
+    "Big Data Modeling and Management Systems (University of California San Diego)": {
+        "link": "https://coursera.org/learn/big-data-management"
+    },
+    "Big Data Services: Capstone Project (Yandex)": {
+        "link": "https://coursera.org/learn/big-data-services"
+    },
+    "Big Data, Artificial Intelligence, and Ethics (University of California, Davis)": {
+        "link": "https://coursera.org/learn/big-data-ai-ethics"
+    },
+    "Big Data, Genes, and Medicine (The State University of New York)": {
+        "link": "https://coursera.org/learn/data-genes-medicine"
+    },
+    "Big Data: adquisiciÃ³n y almacenamiento de datos (Universitat AutÃ²noma de Barcelona)": {
+        "link": "https://coursera.org/learn/adquisicion-almacenamiento-de-datos"
+    },
+    "Big Data: procesamiento y anÃ¡lisis (Universitat AutÃ²noma de Barcelona)": {
+        "link": "https://coursera.org/learn/big-data-procesamiento-analisis"
+    },
+    "Bioinformatic Methods I (University of Toronto)": {
+        "link": "https://coursera.org/learn/bioinformatics-methods-1"
+    },
+    "Bioinformatic Methods II (University of Toronto)": {
+        "link": "https://coursera.org/learn/bioinformatics-methods-2"
+    },
+    "Bioinformatics Capstone: Big Data in Biology (University of California San Diego)": {
+        "link": "https://coursera.org/learn/bioinformatics-project"
+    },
+    "Bioinformatics: Introduction and Methods çç©ä¿¡æ¯å­¦: å¯¼è®ºä¸æ¹æ³ (Peking University)": {
+        "link": "https://coursera.org/learn/bioinformatics-pku"
+    },
+    "Blockchain 360: A State of the Art for Professionals (EIT Digital )": {
+        "link": "https://coursera.org/learn/blockchain-professionals"
+    },
+    "Blockchain for the decision maker (EIT Digital )": {
+        "link": "https://coursera.org/learn/blockchain-decision-maker"
+    },
+    "Browser-based Models with TensorFlow.js (deeplearning.ai)": {
+        "link": "https://coursera.org/learn/browser-based-models-tensorflow"
+    },
+    "Build Your First Android App (Project-Centered Course) (CentraleSupÃ©lec)": {
+        "link": "https://coursera.org/learn/android-app"
+    },
+    "Build Your Own iOS App (University of Toronto)": {
+        "link": "https://coursera.org/learn/build-app"
+    },
+    "Build Your Professional ePortfolio in English (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/eportfolio-english"
+    },
+    "Build a Modern Computer from First Principles: From Nand to Tetris (Project-Centered Course) (Hebrew University of Jerusalem)": {
+        "link": "https://coursera.org/learn/build-a-computer"
+    },
+    "Build a Modern Computer from First Principles: Nand to Tetris Part II (project-centered course) (Hebrew University of Jerusalem)": {
+        "link": "https://coursera.org/learn/nand2tetris2"
+    },
+    "Building AI Applications with Watson APIs (IBM)": {
+        "link": "https://coursera.org/learn/building-ai-applications"
+    },
+    "Building AI Powered Chatbots Without Programming (IBM)": {
+        "link": "https://coursera.org/learn/building-ai-powered-chatbots"
+    },
+    "Building Arduino robots and devices (Moscow Institute of Physics and Technology)": {
+        "link": "https://coursera.org/learn/arduino"
+    },
+    "Building Batch Data Pipelines on GCP (Google Cloud)": {
+        "link": "https://coursera.org/learn/batch-data-pipelines-gcp"
+    },
+    "Building Cloud Services with the Java Spring Framework (Vanderbilt University)": {
+        "link": "https://coursera.org/learn/cloud-services-java-spring-framework"
+    },
+    "Building Conversational Experiences with Dialogflow (Google Cloud)": {
+        "link": "https://coursera.org/learn/conversational-experiences-dialogflow"
+    },
+    "Building Data Visualization Tools (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/r-data-visualization"
+    },
+    "Building Database Applications in PHP (University of Michigan)": {
+        "link": "https://coursera.org/learn/database-applications-php"
+    },
+    "Building Deep Learning Models with TensorFlow (IBM)": {
+        "link": "https://coursera.org/learn/building-deep-learning-models-with-tensorflow"
+    },
+    "Building Interactive 3D Characters and Social VR (University of London, Goldsmiths, University of London)": {
+        "link": "https://coursera.org/learn/interactive-3d-characters-social-virtual-reality"
+    },
+    "Building Resilient Streaming Analytics Systems on GCP (Google Cloud)": {
+        "link": "https://coursera.org/learn/streaming-analytics-systems-gcp"
+    },
+    "Building Resilient Streaming Systems on Google Cloud Platform (Google Cloud)": {
+        "link": "https://coursera.org/learn/building-resilient-streaming-systems-gcp"
+    },
+    "Building Scalable Java Microservices with Spring Boot and Spring Cloud (Google Cloud)": {
+        "link": "https://coursera.org/learn/google-cloud-java-spring"
+    },
+    "Building Web Applications in PHP (University of Michigan)": {
+        "link": "https://coursera.org/learn/web-applications-php"
+    },
+    "Business Application of Machine Learning and Artificial Intelligence in Healthcare (Northeastern University )": {
+        "link": "https://coursera.org/learn/artificialintelligence-in-healthcare"
+    },
+    "C for Everyone: Programming Fundamentals (University of California, Santa Cruz)": {
+        "link": "https://coursera.org/learn/c-for-everyone"
+    },
+    "C for Everyone: Structured Programming (University of California, Santa Cruz)": {
+        "link": "https://coursera.org/learn/c-structured-programming"
+    },
+    "C# Programming for Unity Game Development Capstone Project (University of Colorado System)": {
+        "link": "https://coursera.org/learn/programming-unity-game-development-project"
+    },
+    "C++ For C Programmers, Part A (University of California, Santa Cruz)": {
+        "link": "https://coursera.org/learn/c-plus-plus-a"
+    },
+    "C++ For C Programmers, Part B (University of California, Santa Cruz)": {
+        "link": "https://coursera.org/learn/c-plus-plus-b"
+    },
+    "CAD/BIMæè¡èæç¨å°é èª²ç¨ï¼CAD/BIM Specialization) (National Taiwan University)": {
+        "link": "https://coursera.org/learn/cad-bim-shiwu"
+    },
+    "Calculus and Optimization for Machine Learning (National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/calculus-and-optimization-for-machine-learning"
+    },
+    "Calculus: Single Variable Part 2 - Differentiation (University of Pennsylvania)": {
+        "link": "https://coursera.org/learn/differentiation-calculus"
+    },
+    "Calculus: Single Variable Part 3 - Integration (University of Pennsylvania)": {
+        "link": "https://coursera.org/learn/integration-calculus"
+    },
+    "Capstone Course: Start Up Your Fintech Future (University of Cape Town)": {
+        "link": "https://coursera.org/learn/startup-fintech-capstone"
+    },
+    "Capstone Design Project in Power Electronics (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/power-electronics-capstone"
+    },
+    "Capstone MOOC for \"Android App Development\" (Vanderbilt University)": {
+        "link": "https://coursera.org/learn/aadcapstone"
+    },
+    "Capstone Project â Analyzing a Real Transaction (Moscow Institute of Physics and Technology, American Institute of Business and Economics)": {
+        "link": "https://coursera.org/learn/capstone-project-analyzing-a-real-transaction"
+    },
+    "Capstone Value Creation through Innovation (EIT Digital )": {
+        "link": "https://coursera.org/learn/capstone-value-creation-innovation"
+    },
+    "Capstone:  Autonomous Runway Detection for IoT (EIT Digital )": {
+        "link": "https://coursera.org/learn/autonomous-runway-detection"
+    },
+    "Capstone: Analyzing (Social) Network Data (University of California San Diego)": {
+        "link": "https://coursera.org/learn/intermediate-programming-capstone"
+    },
+    "Capstone: Creating A Sustainability Proposal (University of Colorado System)": {
+        "link": "https://coursera.org/learn/sustainability-proposal"
+    },
+    "Capstone: Photo Tourist Web Application (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/photo-tourist-web-app-capstone"
+    },
+    "Capstone: Retrieving, Processing, and Visualizing Data with Python (University of Michigan)": {
+        "link": "https://coursera.org/learn/python-data-visualization"
+    },
+    "Causal Inference (Columbia University)": {
+        "link": "https://coursera.org/learn/causal-inference"
+    },
+    "Character Setup and Animation (Unity)": {
+        "link": "https://coursera.org/learn/character-setup-animation"
+    },
+    "Circular Economy - Sustainable Materials Management (Lund University, EIT RawMaterials, VITO, Geological Survey of Denmark and Greenland, National Technical University of Athens, Ghent University, Delft University of Technology)": {
+        "link": "https://coursera.org/learn/circular-economy"
+    },
+    "Classical Cryptosystems and Core Concepts (University of Colorado System)": {
+        "link": "https://coursera.org/learn/classical-cryptosystems"
+    },
+    "Client Needs and Software Requirements (University of Alberta)": {
+        "link": "https://coursera.org/learn/client-needs-and-software-requirements"
+    },
+    "Climate Change and Water in Mountains: A Global Concern (University of Geneva)": {
+        "link": "https://coursera.org/learn/climate-changes-mountains-water"
+    },
+    "Cloud Computing Applications, Part 1: Cloud Systems and Infrastructure (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/cloud-applications-part1"
+    },
+    "Cloud Computing Applications, Part 2: Big Data and Applications in the Cloud (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/cloud-applications-part2"
+    },
+    "Cloud Computing Basics (Cloud 101) (LearnQuest)": {
+        "link": "https://coursera.org/learn/cloud-computing-basics"
+    },
+    "Cloud Computing Concepts, Part 1 (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/cloud-computing"
+    },
+    "Cloud Computing Concepts: Part 2 (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/cloud-computing-2"
+    },
+    "Cloud Computing Project (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/cloud-computing-project"
+    },
+    "Cloud Computing Security (University of Colorado System)": {
+        "link": "https://coursera.org/learn/cloud-computing-security"
+    },
+    "Cloud Networking (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/cloud-networking"
+    },
+    "Cloud Security Basics (University of Minnesota)": {
+        "link": "https://coursera.org/learn/cloud-security-basics"
+    },
+    "Cluster Analysis in Data Mining (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/cluster-analysis"
+    },
+    "Code Yourself! An Introduction to Programming (The University of Edinburgh, Universidad ORT Uruguay)": {
+        "link": "https://coursera.org/learn/intro-programming"
+    },
+    "Coding for Designers, Managers, & Entrepreneurs II (University of Virginia)": {
+        "link": "https://coursera.org/learn/uva-coding-for-design-managers-2"
+    },
+    "Coding for Designers, Managers, & Entrepreneurs III (University of Virginia)": {
+        "link": "https://coursera.org/learn/uva-coding-for-design-managers-3"
+    },
+    "Collaborative Robot Safety: Design & Deployment (University at Buffalo, The State University of New York)": {
+        "link": "https://coursera.org/learn/collaborative-robot-safety"
+    },
+    "Combinatorics and Probability (University of California San Diego, National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/combinatorics"
+    },
+    "Command Line Tools for Genomic Data Science (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/genomic-tools"
+    },
+    "Computational Geometry (Saint Petersburg State University)": {
+        "link": "https://coursera.org/learn/computational-geometry"
+    },
+    "Computational Neuroscience (University of Washington)": {
+        "link": "https://coursera.org/learn/computational-neuroscience"
+    },
+    "Computational Thinking for K-12 Educators Capstone (University of California San Diego)": {
+        "link": "https://coursera.org/learn/computational-thinking-k12-educators-capstone"
+    },
+    "Computational Thinking for K-12 Educators: Abstraction, Methods, and Lists (University of California San Diego)": {
+        "link": "https://coursera.org/learn/block-programming-k12-educators-abstraction-methods"
+    },
+    "Computational Thinking for K-12 Educators: Conditional Loops and If Statements (University of California San Diego)": {
+        "link": "https://coursera.org/learn/block-programming-k12-educators-conditional-loops-if-statement"
+    },
+    "Computational Thinking for K-12 Educators: Nested If Statements and Compound Conditionals (University of California San Diego)": {
+        "link": "https://coursera.org/learn/block-programming-k12-educators-nested-if-statement-compound-conditionals"
+    },
+    "Computational Thinking for K-12 Educators: Sequences and Loops (University of California San Diego)": {
+        "link": "https://coursera.org/learn/computational-thinking-k12-educators-sequences-loops"
+    },
+    "Computational Thinking for K-12 Educators: Variables and Nested Loops (University of California San Diego)": {
+        "link": "https://coursera.org/learn/block-programming-k12-educators-variables-nested-loops"
+    },
+    "Computational Thinking for Problem Solving (University of Pennsylvania)": {
+        "link": "https://coursera.org/learn/computational-thinking-problem-solving"
+    },
+    "Computational Vision (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/mind-machine-computational-vision"
+    },
+    "Computer Architecture (Princeton University)": {
+        "link": "https://coursera.org/learn/comparch"
+    },
+    "Computer Science:  Algorithms, Theory, and Machines (Princeton University)": {
+        "link": "https://coursera.org/learn/cs-algorithms-theory-machines"
+    },
+    "Computer Science: Programming with a Purpose (Princeton University)": {
+        "link": "https://coursera.org/learn/cs-programming-java"
+    },
+    "Computer Simulations (University of California, Davis)": {
+        "link": "https://coursera.org/learn/computer-simulations"
+    },
+    "Computer Vision Basics (University at Buffalo, The State University of New York)": {
+        "link": "https://coursera.org/learn/computer-vision-basics"
+    },
+    "Computers, Waves, Simulations: A Practical Introduction to Numerical Methods using Python (Ludwig-Maximilians-UniversitÃ¤t MÃ¼nchen (LMU))": {
+        "link": "https://coursera.org/learn/computers-waves-simulations"
+    },
+    "Concurrency in Go (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/golang-concurrency"
+    },
+    "Concurrent Programming in Java (Rice University)": {
+        "link": "https://coursera.org/learn/concurrent-programming-in-java"
+    },
+    "Configuration Management and the Cloud (Google)": {
+        "link": "https://coursera.org/learn/configuration-management-cloud"
+    },
+    "Construction Cost Estimating and Cost Control (Columbia University)": {
+        "link": "https://coursera.org/learn/construction-cost-estimating"
+    },
+    "Construction Finance (Columbia University)": {
+        "link": "https://coursera.org/learn/construction-finance"
+    },
+    "Construction Project Management (Columbia University)": {
+        "link": "https://coursera.org/learn/construction-project-management"
+    },
+    "Construction Scheduling (Columbia University)": {
+        "link": "https://coursera.org/learn/construction-scheduling"
+    },
+    "Continuous Delivery & DevOps (University of Virginia)": {
+        "link": "https://coursera.org/learn/uva-darden-continous-delivery-devops"
+    },
+    "Continuous Integration (University of California, Davis)": {
+        "link": "https://coursera.org/learn/continuous-integration"
+    },
+    "Control automÃ¡tico: La tecnologÃ­a invisible (Universidad Nacional AutÃ³noma de MÃ©xico)": {
+        "link": "https://coursera.org/learn/control-automatico"
+    },
+    "Control of Mobile Robots (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/mobile-robot"
+    },
+    "Control of Nonlinear Spacecraft Attitude Motion (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/nonlinear-spacecraft-attitude-control"
+    },
+    "Converter Circuits (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/converter-circuits"
+    },
+    "Converter Control (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/converter-control"
+    },
+    "Convolutional Neural Networks (deeplearning.ai)": {
+        "link": "https://coursera.org/learn/convolutional-neural-networks"
+    },
+    "Convolutional Neural Networks in TensorFlow (deeplearning.ai)": {
+        "link": "https://coursera.org/learn/convolutional-neural-networks-tensorflow"
+    },
+    "Core Interaction Programming (Unity)": {
+        "link": "https://coursera.org/learn/core-interaction-programming"
+    },
+    "Crash Course on Python (Google)": {
+        "link": "https://coursera.org/learn/python-crash-course"
+    },
+    "Creating Cutscenes in Unity (Unity)": {
+        "link": "https://coursera.org/learn/creating-cutscenes-unity"
+    },
+    "Creating Innovation (Macquarie University)": {
+        "link": "https://coursera.org/learn/creating-innovation"
+    },
+    "Creating Toolpaths for a CNC Lathe (Autodesk)": {
+        "link": "https://coursera.org/learn/cnc-toolpaths-cnc-lathe"
+    },
+    "Creative Problem Solving (University of Minnesota)": {
+        "link": "https://coursera.org/learn/creative-problem-solving"
+    },
+    "Creative Programming for Digital Media & Mobile Apps (University of London, Goldsmiths, University of London)": {
+        "link": "https://coursera.org/learn/digitalmedia"
+    },
+    "Cryptographic Hash and Integrity Protection (University of Colorado System)": {
+        "link": "https://coursera.org/learn/cryptographic-hash-integrity-protection"
+    },
+    "Cryptography (University of Maryland, College Park)": {
+        "link": "https://coursera.org/learn/cryptography"
+    },
+    "Cryptography I (Stanford University)": {
+        "link": "https://coursera.org/learn/crypto"
+    },
+    "Cryptography II (Stanford University)": {
+        "link": "https://coursera.org/learn/crypto2"
+    },
+    "Cryptography and Hashing Overview (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/crypto-hashing"
+    },
+    "Cryptography and Information Theory (University of Colorado System)": {
+        "link": "https://coursera.org/learn/crypto-info-theory"
+    },
+    "Cryptography: Boolean functions and related problems (Novosibirsk State University )": {
+        "link": "https://coursera.org/learn/cryptography-boolean-functions"
+    },
+    "Cyber Attack Countermeasures (New York University Tandon School of Engineering)": {
+        "link": "https://coursera.org/learn/cyber-attack-countermeasures"
+    },
+    "Cyber Security in Manufacturing (University at Buffalo, The State University of New York)": {
+        "link": "https://coursera.org/learn/cyber-security-manufacturing"
+    },
+    "Cyber Threats and Attack Vectors (University of Colorado System)": {
+        "link": "https://coursera.org/learn/cyber-threats-attack-vectors"
+    },
+    "Cyber-Physical Systems: Modeling and Simulation (University of California, Santa Cruz)": {
+        "link": "https://coursera.org/learn/cyber-physical-systems-1"
+    },
+    "Cybersecurity Capstone Project (University of Maryland, College Park)": {
+        "link": "https://coursera.org/learn/cyber-security-capstone"
+    },
+    "Cybersecurity Compliance Framework & System Administration (IBM)": {
+        "link": "https://coursera.org/learn/cybersecurity-compliance-framework-system-administration"
+    },
+    "Cybersecurity Policy for Aviation and Internet Infrastructures (University of Colorado System)": {
+        "link": "https://coursera.org/learn/cybersecurity-policy-aviation-internet"
+    },
+    "Cybersecurity Policy for Water and Electricity Infrastructures (University of Colorado System)": {
+        "link": "https://coursera.org/learn/cybersecurity-policy-water-electricity"
+    },
+    "Cybersecurity Roles, Processes & Operating System Security (IBM)": {
+        "link": "https://coursera.org/learn/cybersecurity-roles-processes-operating-system-security"
+    },
+    "Cybersecurity and Its Ten Domains (University System of Georgia)": {
+        "link": "https://coursera.org/learn/cyber-security-domain"
+    },
+    "Cybersecurity and Mobility (University System of Georgia)": {
+        "link": "https://coursera.org/learn/cybersecurity-mobility"
+    },
+    "Cybersecurity and the Internet of Things (University System of Georgia)": {
+        "link": "https://coursera.org/learn/iot-cyber-security"
+    },
+    "Cybersecurity and the X-Factor (University System of Georgia)": {
+        "link": "https://coursera.org/learn/cybersecurity-and-x-factor"
+    },
+    "Cybersecurity for Identity Protection (EIT Digital )": {
+        "link": "https://coursera.org/learn/cybersecurity"
+    },
+    "DDoS Attacks and Defenses (University of Colorado System)": {
+        "link": "https://coursera.org/learn/ddos-attacks-and-defense"
+    },
+    "Data Analysis Tools (Wesleyan University)": {
+        "link": "https://coursera.org/learn/data-analysis-tools"
+    },
+    "Data Analysis and Reporting in SAS Visual Analytics (SAS)": {
+        "link": "https://coursera.org/learn/data-analysis-reporting-sas-va"
+    },
+    "Data Analysis and Representation, Selection and Iteration (University of Colorado System)": {
+        "link": "https://coursera.org/learn/data-analysis-representation-selection-iteration"
+    },
+    "Data Analysis with Python (IBM)": {
+        "link": "https://coursera.org/learn/data-analysis-with-python"
+    },
+    "Data Analytics Foundations for Accountancy I (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/data-analytics-accountancy-1"
+    },
+    "Data Analytics Foundations for Accountancy II (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/data-analytics-accountancy-2"
+    },
+    "Data Analytics for Lean Six Sigma (University of Amsterdam)": {
+        "link": "https://coursera.org/learn/data-analytics-for-lean-six-sigma"
+    },
+    "Data Collection and Processing with Python (University of Michigan)": {
+        "link": "https://coursera.org/learn/data-collection-processing-python"
+    },
+    "Data Communications and Network Services (Cisco)": {
+        "link": "https://coursera.org/learn/data-communication-network-services"
+    },
+    "Data Management and Visualization (Wesleyan University)": {
+        "link": "https://coursera.org/learn/data-visualization"
+    },
+    "Data Management for Clinical Research (Vanderbilt University)": {
+        "link": "https://coursera.org/learn/clinical-data-management"
+    },
+    "Data Manipulation at Scale: Systems and Algorithms (University of Washington)": {
+        "link": "https://coursera.org/learn/data-manipulation"
+    },
+    "Data Mining Project (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/data-mining-project"
+    },
+    "Data Modeling and Regression Analysis in Business (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/data-modeling-regression-analysis-business"
+    },
+    "Data Pipelines with TensorFlow Data Services (deeplearning.ai)": {
+        "link": "https://coursera.org/learn/data-pipelines-tensorflow"
+    },
+    "Data Processing Using Python (Nanjing University)": {
+        "link": "https://coursera.org/learn/python-data-processing"
+    },
+    "Data Processing and Feature Engineering with MATLAB (MathWorks)": {
+        "link": "https://coursera.org/learn/feature-engineering-matlab"
+    },
+    "Data Science Capstone (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/data-science-project"
+    },
+    "Data Science Math Skills (Duke University)": {
+        "link": "https://coursera.org/learn/datasciencemathskills"
+    },
+    "Data Science Methodology (IBM)": {
+        "link": "https://coursera.org/learn/data-science-methodology"
+    },
+    "Data Science Project: MATLAB for the Real World (MathWorks)": {
+        "link": "https://coursera.org/learn/matlab-capstone"
+    },
+    "Data Science at Scale - Capstone Project (University of Washington)": {
+        "link": "https://coursera.org/learn/datasci-capstone"
+    },
+    "Data Science for Business Innovation (EIT Digital , Politecnico di Milano)": {
+        "link": "https://coursera.org/learn/data-science-for-business-innovation"
+    },
+    "Data Science in Real Life (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/real-life-data-science"
+    },
+    "Data Science in Stratified Healthcare and Precision Medicine (The University of Edinburgh)": {
+        "link": "https://coursera.org/learn/datascimed"
+    },
+    "Data Structures (University of California San Diego, National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/data-structures"
+    },
+    "Data Structures and Algorithms (I) (Tsinghua University)": {
+        "link": "https://coursera.org/learn/data-structures-algorithms-1"
+    },
+    "Data Structures and Algorithms (II) (Tsinghua University)": {
+        "link": "https://coursera.org/learn/data-structures-algorithms-2"
+    },
+    "Data Structures and Algorithms (III) (Tsinghua University)": {
+        "link": "https://coursera.org/learn/data-structures-algorithms-3"
+    },
+    "Data Structures and Algorithms (IV) (Tsinghua University)": {
+        "link": "https://coursera.org/learn/data-structures-algorithms-4"
+    },
+    "Data Structures and Design Patterns for Game Developers (University of Colorado System)": {
+        "link": "https://coursera.org/learn/data-structures-design-patterns"
+    },
+    "Data Structures and Performance (University of California San Diego)": {
+        "link": "https://coursera.org/learn/data-structures-optimizing-performance"
+    },
+    "Data Visualization (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/datavisualization"
+    },
+    "Data Visualization and Communication with Tableau (Duke University)": {
+        "link": "https://coursera.org/learn/analytics-tableau"
+    },
+    "Data Visualization with Python (IBM)": {
+        "link": "https://coursera.org/learn/python-for-data-visualization"
+    },
+    "Data Visualization with Tableau Project (University of California, Davis)": {
+        "link": "https://coursera.org/learn/dataviz-project"
+    },
+    "Data Warehouse Concepts, Design, and Data Integration (University of Colorado System)": {
+        "link": "https://coursera.org/learn/dwdesign"
+    },
+    "Data in Database (Arizona State University)": {
+        "link": "https://coursera.org/learn/data-in-database"
+    },
+    "Data-driven Astronomy (The University of Sydney)": {
+        "link": "https://coursera.org/learn/data-driven-astronomy"
+    },
+    "Databases and SQL for Data Science (IBM)": {
+        "link": "https://coursera.org/learn/sql-data-science"
+    },
+    "Decentralized Applications (Dapps) (University at Buffalo, The State University of New York)": {
+        "link": "https://coursera.org/learn/decentralized-apps-on-blockchain"
+    },
+    "Decision Criteria & Applications (University of Michigan)": {
+        "link": "https://coursera.org/learn/decision-criteria-and-applications"
+    },
+    "Deep Learning for Business (Yonsei University)": {
+        "link": "https://coursera.org/learn/deep-learning-business"
+    },
+    "Deep Learning in Computer Vision (National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/deep-learning-in-computer-vision"
+    },
+    "Deep Neural Networks with PyTorch (IBM)": {
+        "link": "https://coursera.org/learn/deep-neural-networks-with-pytorch"
+    },
+    "Dense Gases, Liquids and Solids (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/dense-gases-liquids-solids"
+    },
+    "Deploying Machine Learning Models (University of California San Diego)": {
+        "link": "https://coursera.org/learn/deploying-machine-learning-models"
+    },
+    "Desarrollo de Aplicaciones Web: Conceptos BÃ¡sicos (University of New Mexico)": {
+        "link": "https://coursera.org/learn/aplicaciones-web"
+    },
+    "Desarrollo de Videojuegos 3D en Unity: Una IntroducciÃ³n (Universidad de los Andes)": {
+        "link": "https://coursera.org/learn/juegos-3d"
+    },
+    "Desarrollo de aplicaciones con Android (Universidad Nacional AutÃ³noma de MÃ©xico)": {
+        "link": "https://coursera.org/learn/desarrollo-de-aplicaciones"
+    },
+    "Desarrollo del lado servidor: NodeJS, Express y MongoDB (Universidad Austral)": {
+        "link": "https://coursera.org/learn/desarrollo-lado-servidor-nodejs-express-mongodb"
+    },
+    "Design Patterns (University of Alberta)": {
+        "link": "https://coursera.org/learn/design-patterns"
+    },
+    "Design Principles: an Introduction (University of California San Diego)": {
+        "link": "https://coursera.org/learn/design-principles"
+    },
+    "Design Thinking (HEC Paris)": {
+        "link": "https://coursera.org/learn/design-thinking-innovation"
+    },
+    "Design Thinking and Predictive Analytics for Data Products (University of California San Diego)": {
+        "link": "https://coursera.org/learn/design-thinking-predictive-analytics-data-products"
+    },
+    "Design Thinking for Innovation (University of Virginia)": {
+        "link": "https://coursera.org/learn/uva-darden-design-thinking-innovation"
+    },
+    "Design and Analyze Secure Networked Systems (University of Colorado System)": {
+        "link": "https://coursera.org/learn/design-secure-networked-systems"
+    },
+    "Design and Build a Data Warehouse for Business Intelligence Implementation (University of Colorado System)": {
+        "link": "https://coursera.org/learn/data-warehouse-bi-building"
+    },
+    "Design of High-Performance Optical Systems (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/design-high-performance-optical-systems"
+    },
+    "Design-Led Strategy: Design thinking for business strategy and entrepreneurship (The University of Sydney)": {
+        "link": "https://coursera.org/learn/design-strategy"
+    },
+    "Design: Creation of Artifacts in Society (University of Pennsylvania)": {
+        "link": "https://coursera.org/learn/design"
+    },
+    "Designing Cities (University of Pennsylvania)": {
+        "link": "https://coursera.org/learn/designing-cities"
+    },
+    "Designing data-intensive applications (Universidad Nacional AutÃ³noma de MÃ©xico)": {
+        "link": "https://coursera.org/learn/data-intensive-applications"
+    },
+    "Designing, Running, and Analyzing Experiments (University of California San Diego)": {
+        "link": "https://coursera.org/learn/designexperiments"
+    },
+    "Detecting and Mitigating Cyber Threats and Attacks (University of Colorado System)": {
+        "link": "https://coursera.org/learn/detecting-cyber-attacks"
+    },
+    "DevOps Culture and Mindset (University of California, Davis)": {
+        "link": "https://coursera.org/learn/devops-culture-and-mindset"
+    },
+    "Developing AI Applications on Azure (LearnQuest)": {
+        "link": "https://coursera.org/learn/developing-ai-applications-azure"
+    },
+    "Developing Android Apps with App Inventor (The Hong Kong University of Science and Technology)": {
+        "link": "https://coursera.org/learn/app-inventor-android"
+    },
+    "Developing FPGA-accelerated cloud applications with SDAccel: Practice (Politecnico di Milano)": {
+        "link": "https://coursera.org/learn/fpga-sdaccel-practice"
+    },
+    "Developing FPGA-accelerated cloud applications with SDAccel: Theory (Politecnico di Milano)": {
+        "link": "https://coursera.org/learn/fpga-sdaccel-theory"
+    },
+    "Developing a Systems Mindset (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/systems-mindset"
+    },
+    "Development of Real-Time Systems (EIT Digital )": {
+        "link": "https://coursera.org/learn/real-time-systems"
+    },
+    "Device-based Models with TensorFlow Lite (deeplearning.ai)": {
+        "link": "https://coursera.org/learn/device-based-models-tensorflow"
+    },
+    "Differential Equations for Engineers (The Hong Kong University of Science and Technology)": {
+        "link": "https://coursera.org/learn/differential-equations-engineers"
+    },
+    "Digital Manufacturing & Design (University at Buffalo, The State University of New York)": {
+        "link": "https://coursera.org/learn/digital-manufacturing-design"
+    },
+    "Digital Signal Processing (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/dsp"
+    },
+    "Digital Systems: From Logic Gates to Processors (Universitat AutÃ²noma de Barcelona)": {
+        "link": "https://coursera.org/learn/digital-systems"
+    },
+    "Digital Thread: Components (University at Buffalo, The State University of New York)": {
+        "link": "https://coursera.org/learn/digital-thread-components"
+    },
+    "Digital Thread: Implementation (University at Buffalo, The State University of New York)": {
+        "link": "https://coursera.org/learn/digital-thread-implementation"
+    },
+    "Diode - pn Junction and Metal Semiconductor Contact (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/diode-pn-junction-metal-semiconductor-contact"
+    },
+    "Discrete Math and Analyzing Social Graphs (National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/discrete-math-and-analyzing-social-graphs"
+    },
+    "Discrete Mathematics (Shanghai Jiao Tong University)": {
+        "link": "https://coursera.org/learn/discrete-mathematics"
+    },
+    "Discrete Optimization (The University of Melbourne)": {
+        "link": "https://coursera.org/learn/discrete-optimization"
+    },
+    "Displays (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/displays"
+    },
+    "Distributed Computing with Spark SQL (University of California, Davis)": {
+        "link": "https://coursera.org/learn/spark-sql"
+    },
+    "Distributed Programming in Java (Rice University)": {
+        "link": "https://coursera.org/learn/distributed-programming-in-java"
+    },
+    "Divide and Conquer, Sorting and Searching, and Randomized Algorithms (Stanford University)": {
+        "link": "https://coursera.org/learn/algorithms-divide-conquer"
+    },
+    "DoÄrusal Cebir I: Uzaylar ve Ä°Ålemciler / Linear Algebra I: Spaces and Operators (KoÃ§ University)": {
+        "link": "https://coursera.org/learn/linearalgebra1"
+    },
+    "DoÄrusal Cebir II: Kare Matrisler, Hesaplama YÃ¶ntemleri ve Uygulamalar / Linear Algebra II: Square Matrices, Calculation Methods and Applications (KoÃ§ University)": {
+        "link": "https://coursera.org/learn/linearalgebra2"
+    },
+    "Dynamical Modeling Methods for Systems Biology (Icahn School of Medicine at Mount Sinai)": {
+        "link": "https://coursera.org/learn/dynamical-modeling"
+    },
+    "Elastic Cloud Infrastructure: Scaling and Automation (Google Cloud)": {
+        "link": "https://coursera.org/learn/gcp-infrastructure-scaling-automation"
+    },
+    "Elastic Cloud Infrastructure: Scaling and Automation dalam bahasa Indonesia (Google Cloud)": {
+        "link": "https://coursera.org/learn/elastic-cloud-infrastructure-scaling-automation-id"
+    },
+    "Electric Industry Operations and Markets (Duke University)": {
+        "link": "https://coursera.org/learn/electricity"
+    },
+    "Electric Power Systems (University at Buffalo, The State University of New York)": {
+        "link": "https://coursera.org/learn/electric-power-systems"
+    },
+    "Electric Utilities Fundamentals and Future (University of Colorado System)": {
+        "link": "https://coursera.org/learn/electric-utilities"
+    },
+    "Electric Vehicles and Mobility (Ãcole des Ponts ParisTech)": {
+        "link": "https://coursera.org/learn/electric-vehicles-mobility"
+    },
+    "Electrodynamics: An Introduction (Korea Advanced Institute of Science and Technology(KAIST))": {
+        "link": "https://coursera.org/learn/electrodynamics-introduction"
+    },
+    "Electrodynamics: Analysis of Electric Fields (Korea Advanced Institute of Science and Technology(KAIST))": {
+        "link": "https://coursera.org/learn/electrodynamics-analysis-of-electric-fields"
+    },
+    "Electrodynamics: Electric and Magnetic Fields (Korea Advanced Institute of Science and Technology(KAIST))": {
+        "link": "https://coursera.org/learn/electrodynamics-electric-magnetic-fields"
+    },
+    "Electrodynamics: In-depth Solutions for Maxwellâs Equations (Korea Advanced Institute of Science and Technology(KAIST))": {
+        "link": "https://coursera.org/learn/electrodynamics-solutions-maxwells-equations"
+    },
+    "Embedded Hardware and Operating Systems (EIT Digital )": {
+        "link": "https://coursera.org/learn/embedded-operating-system"
+    },
+    "Embedded Software and Hardware Architecture (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/embedded-software-hardware"
+    },
+    "End-to-End Machine Learning with TensorFlow on GCP (Google Cloud)": {
+        "link": "https://coursera.org/learn/end-to-end-ml-tensorflow-gcp"
+    },
+    "Energy 101: The Big Picture (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/energy-101"
+    },
+    "Energy, Environment, and Everyday Life (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/energy-environment-life"
+    },
+    "Energy: The Enterprise (University at Buffalo, The State University of New York)": {
+        "link": "https://coursera.org/learn/energy-industry-overview"
+    },
+    "Engineering Design Process with Autodesk Fusion 360 (Autodesk)": {
+        "link": "https://coursera.org/learn/engineering-design-process-fusion-360"
+    },
+    "Engineering Health: Introduction to Yoga and Physiology (New York University Tandon School of Engineering)": {
+        "link": "https://coursera.org/learn/engineering-health-yoga-physiology"
+    },
+    "Engineering Life: Synbio, Bioethics & Public Policy (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/synbioethics"
+    },
+    "Engineering Maintainable Android Apps (Vanderbilt University)": {
+        "link": "https://coursera.org/learn/engineeringandroidapps"
+    },
+    "Engineering Practices for Building Quality Software (University of Minnesota)": {
+        "link": "https://coursera.org/learn/engineering-practices-secure-software-quality"
+    },
+    "Engineering Project Management: Initiating and Planning (Rice University)": {
+        "link": "https://coursera.org/learn/initiating-planning"
+    },
+    "Engineering Project Management: Risk, Quality, Teams, and Procurement (Rice University)": {
+        "link": "https://coursera.org/learn/project-risk-quality-management"
+    },
+    "Engineering Project Management: Scope, Time and Cost Management (Rice University)": {
+        "link": "https://coursera.org/learn/scope-time-management-cost"
+    },
+    "Engineering Systems in Motion: Dynamics of Particles and Bodies in 2D Motion (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/dynamics"
+    },
+    "English for Research Publication Purposes: Capstone Project (Moscow Institute of Physics and Technology)": {
+        "link": "https://coursera.org/learn/english-for-research-publication-purposes-capstone-project"
+    },
+    "English for Science, Technology, Engineering, and Mathematics (University of Pennsylvania)": {
+        "link": "https://coursera.org/learn/stem"
+    },
+    "Enterprise Architecture (Peter the Great St. Petersburg Polytechnic University)": {
+        "link": "https://coursera.org/learn/enterprise-architecture"
+    },
+    "Enterprise System Management and Security (University of Colorado System)": {
+        "link": "https://coursera.org/learn/enterprise-system-management-security"
+    },
+    "Enterprise Systems (University of Minnesota)": {
+        "link": "https://coursera.org/learn/enterprise-systems"
+    },
+    "Enterprise and Infrastructure Security (New York University Tandon School of Engineering)": {
+        "link": "https://coursera.org/learn/enterprise-infrastructure-security"
+    },
+    "Environmental Management & Ethics (Technical University of Denmark (DTU))": {
+        "link": "https://coursera.org/learn/environmental-management-ethics"
+    },
+    "Equivalent Circuit Cell Model Simulation (University of Colorado System)": {
+        "link": "https://coursera.org/learn/equivalent-circuit-cell-model-simulation"
+    },
+    "Essential Cloud Infrastructure: Core Services (Google Cloud)": {
+        "link": "https://coursera.org/learn/gcp-infrastructure-core-services"
+    },
+    "Essential Cloud Infrastructure: Foundation (Google Cloud)": {
+        "link": "https://coursera.org/learn/gcp-infrastructure-foundation"
+    },
+    "Ethics, Technology and Engineering (Eindhoven University of Technology)": {
+        "link": "https://coursera.org/learn/ethics-technology-engineering"
+    },
+    "Evaluating User Interfaces (University of Minnesota)": {
+        "link": "https://coursera.org/learn/ui-testing"
+    },
+    "Excel/VBA for Creative Problem Solving, Part 1 (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/excel-vba-for-creative-problem-solving-part-1"
+    },
+    "Excel/VBA for Creative Problem Solving, Part 2 (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/excel-vba-for-creative-problem-solving-part-2"
+    },
+    "Excel/VBA for Creative Problem Solving, Part 3 (Projects) (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/excel-vba-for-creative-problem-solving-part-3-projects"
+    },
+    "Executive Data Science Capstone (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/executive-data-science-capstone"
+    },
+    "Expanded FPGA Training with NIOS II (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/fpga-training-nios-ii"
+    },
+    "Experimentation for Improvement (McMaster University)": {
+        "link": "https://coursera.org/learn/experimentation"
+    },
+    "Exploiting and Securing Vulnerabilities in Java Applications (University of California, Davis)": {
+        "link": "https://coursera.org/learn/exploiting-securing-vulnerabilities-java-applications"
+    },
+    "Exploratory Data Analysis with MATLAB (MathWorks)": {
+        "link": "https://coursera.org/learn/exploratory-data-analysis-matlab"
+    },
+    "Exploring Emerging Technologies for Lifelong Learning and Success (The State University of New York, University at Buffalo / Binghamton University)": {
+        "link": "https://coursera.org/learn/emerging-technologies-lifelong-learning"
+    },
+    "Exploring Quantum Physics (University of Maryland, College Park)": {
+        "link": "https://coursera.org/learn/quantum-physics"
+    },
+    "Exploring Renewable Energy Schemes (University of Pennsylvania)": {
+        "link": "https://coursera.org/learn/exploring-renewable-energy"
+    },
+    "Exploring âand âPreparing âyour âData with BigQuery (Google Cloud)": {
+        "link": "https://coursera.org/learn/gcp-exploring-preparing-data-bigquery"
+    },
+    "Feature Engineering (Google Cloud)": {
+        "link": "https://coursera.org/learn/feature-engineering"
+    },
+    "Ferrous Technology I (Pohang University of Science and Technology)": {
+        "link": "https://coursera.org/learn/ferrous-technology-1"
+    },
+    "Ferrous Technology II (Pohang University of Science and Technology)": {
+        "link": "https://coursera.org/learn/ferrous-technology-2"
+    },
+    "FinTech Risk Management (The Hong Kong University of Science and Technology)": {
+        "link": "https://coursera.org/learn/fintech-risk-management"
+    },
+    "FinTech Security and Regulation (RegTech) (The Hong Kong University of Science and Technology)": {
+        "link": "https://coursera.org/learn/regtech"
+    },
+    "Financial Engineering and Risk Management Part I (Columbia University)": {
+        "link": "https://coursera.org/learn/financial-engineering-1"
+    },
+    "Financial Engineering and Risk Management Part II (Columbia University)": {
+        "link": "https://coursera.org/learn/financial-engineering-2"
+    },
+    "Financing and Initiating Major Engineering Projects (University of Leeds)": {
+        "link": "https://coursera.org/learn/financing-major-engineering-projects"
+    },
+    "Finding Hidden Messages in DNA (Bioinformatics I) (University of California San Diego)": {
+        "link": "https://coursera.org/learn/dna-analysis"
+    },
+    "Finding Mutations in DNA and Proteins (Bioinformatics VI) (University of California San Diego)": {
+        "link": "https://coursera.org/learn/dna-mutations"
+    },
+    "First Order Optical System Design (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/first-order-optical-system-design"
+    },
+    "First Steps in Linear Algebra for Machine Learning (National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/first-steps-in-linear-algebra-for-machine-learning"
+    },
+    "Fitting Statistical Models to Data with Python (University of Michigan)": {
+        "link": "https://coursera.org/learn/fitting-statistical-models-data-python"
+    },
+    "Foundations for Big Data Analysis with SQL (Cloudera)": {
+        "link": "https://coursera.org/learn/foundations-big-data-analysis-sql"
+    },
+    "Foundations of Data Science: K-Means Clustering in Python (University of London, Goldsmiths, University of London)": {
+        "link": "https://coursera.org/learn/data-science-k-means-clustering-python"
+    },
+    "Foundations of Objective-C App Development (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/objective-c"
+    },
+    "Framework for Data Collection and Analysis (University of Maryland, College Park)": {
+        "link": "https://coursera.org/learn/data-collection-framework"
+    },
+    "Front-End JavaScript Frameworks: Angular (The Hong Kong University of Science and Technology)": {
+        "link": "https://coursera.org/learn/angular"
+    },
+    "Front-End Web Development with React (The Hong Kong University of Science and Technology)": {
+        "link": "https://coursera.org/learn/front-end-react"
+    },
+    "Front-End Web UI Frameworks and Tools: Bootstrap 4 (The Hong Kong University of Science and Technology)": {
+        "link": "https://coursera.org/learn/bootstrap-4"
+    },
+    "Functional Program Design in Scala (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/progfun2"
+    },
+    "Functional Programming Principles in Scala (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/progfun1"
+    },
+    "Functional Programming in Scala Capstone (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/scala-capstone"
+    },
+    "Functions, Methods, and Interfaces in Go (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/golang-functions-methods"
+    },
+    "Fundamentals of Audio and Music Engineering: Part 1 Musical Sound & Electronics (University of Rochester)": {
+        "link": "https://coursera.org/learn/audio-engineering"
+    },
+    "Fundamentals of Digital Image and Video Processing (Northwestern University)": {
+        "link": "https://coursera.org/learn/digital"
+    },
+    "Fundamentals of Engineering Exam Review (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/fe-exam"
+    },
+    "Fundamentals of Fluid Power (University of Minnesota)": {
+        "link": "https://coursera.org/learn/fluid-power"
+    },
+    "Fundamentals of Fluid-Solid Interactions (Ãcole Polytechnique)": {
+        "link": "https://coursera.org/learn/fluid-solid-interaction"
+    },
+    "Fundamentals of Machine Learning in Finance (New York University Tandon School of Engineering)": {
+        "link": "https://coursera.org/learn/fundamentals-machine-learning-in-finance"
+    },
+    "Fundamentals of Macroscopic and Microscopic Thermodynamics (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/macroscopic-microscopic-thermodynamics"
+    },
+    "Fundamentals of Network Communication (University of Colorado System)": {
+        "link": "https://coursera.org/learn/fundamentals-network-communications"
+    },
+    "Fundamentals of Parallelism on Intel Architecture (Intel)": {
+        "link": "https://coursera.org/learn/parallelism-ia"
+    },
+    "Fundamentals of Project Planning and Management (University of Virginia)": {
+        "link": "https://coursera.org/learn/uva-darden-project-management"
+    },
+    "Fundamentals of Quantitative Modeling (University of Pennsylvania)": {
+        "link": "https://coursera.org/learn/wharton-quantitative-modeling"
+    },
+    "Fundamentals of Reinforcement Learning (University of Alberta, Alberta Machine Intelligence Institute)": {
+        "link": "https://coursera.org/learn/fundamentals-of-reinforcement-learning"
+    },
+    "Fundamentals of Scalable Data Science (IBM)": {
+        "link": "https://coursera.org/learn/ds"
+    },
+    "Fundamentals of particle accelerator technology  (NPAP MOOC) (Lund University)": {
+        "link": "https://coursera.org/learn/fundamentals-particle-accelerator-technology"
+    },
+    "Fundamentals of waves and vibrations (Ãcole Polytechnique)": {
+        "link": "https://coursera.org/learn/fundamentals-waves-vibrations"
+    },
+    "FÃ­sica: DimensiÃ³n y Movimiento (TecnolÃ³gico de Monterrey)": {
+        "link": "https://coursera.org/learn/fisica-dimension-movimiento"
+    },
+    "FÃ­sica: Vectores, Trabajo y EnergÃ­a (TecnolÃ³gico de Monterrey)": {
+        "link": "https://coursera.org/learn/fisica-vectores-trabajo-energia"
+    },
+    "GIS Data Acquisition and Map Design (University of Toronto)": {
+        "link": "https://coursera.org/learn/gis-data-acquisition-map-design"
+    },
+    "GIS, Mapping, and Spatial Analysis Capstone (University of Toronto)": {
+        "link": "https://coursera.org/learn/gis-mapping-spatial-analysis-capstone"
+    },
+    "Game Development for Modern Platforms (Michigan State University)": {
+        "link": "https://coursera.org/learn/gamedev-platforms"
+    },
+    "Games without Chance: Combinatorial Game Theory (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/combinatorial-game-theory"
+    },
+    "Games, Sensors and Media (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/games"
+    },
+    "Generative Design for Additive Manufacturing (Autodesk)": {
+        "link": "https://coursera.org/learn/generative-design-additive-manufacturing"
+    },
+    "Generative Design for Industrial Applications (Autodesk)": {
+        "link": "https://coursera.org/learn/generative-design-industrial-applications"
+    },
+    "Generative Design for Part Consolidation (Autodesk)": {
+        "link": "https://coursera.org/learn/generative-design-part-consolidation"
+    },
+    "Generative Design for Performance and Weight Reduction (Autodesk)": {
+        "link": "https://coursera.org/learn/generative-design-performance-weight-reduction"
+    },
+    "Geodesign: Change Your World (The Pennsylvania State University)": {
+        "link": "https://coursera.org/learn/geodesign"
+    },
+    "Geometric Algorithms (EIT Digital )": {
+        "link": "https://coursera.org/learn/geometric-algorithms"
+    },
+    "Geospatial Analysis Project (University of California, Davis)": {
+        "link": "https://coursera.org/learn/gis-capstone"
+    },
+    "Geospatial and Environmental Analysis (University of California, Davis)": {
+        "link": "https://coursera.org/learn/spatial-analysis"
+    },
+    "Getting Started with AWS Machine Learning (Amazon Web Services)": {
+        "link": "https://coursera.org/learn/aws-machine-learning"
+    },
+    "Getting Started with Go (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/golang-getting-started"
+    },
+    "Getting Started with Google Kubernetes Engine (Google Cloud)": {
+        "link": "https://coursera.org/learn/google-kubernetes-engine"
+    },
+    "Getting started in cryo-EM (Caltech)": {
+        "link": "https://coursera.org/learn/cryo-em"
+    },
+    "Getting started with Augmented Reality (Institut Mines-TÃ©lÃ©com)": {
+        "link": "https://coursera.org/learn/augmented-reality"
+    },
+    "Global Environmental Management (Technical University of Denmark (DTU))": {
+        "link": "https://coursera.org/learn/global-environmental-management"
+    },
+    "Global Postharvest Loss Prevention: Fundamentals, Technologies, and Actors (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/postharvest"
+    },
+    "Global Warming I: The Science and Modeling of Climate Change (The University of Chicago)": {
+        "link": "https://coursera.org/learn/global-warming"
+    },
+    "Global Warming II: Create Your Own Models in Python (The University of Chicago)": {
+        "link": "https://coursera.org/learn/global-warming-model"
+    },
+    "Google Cloud Platform Big Data and Machine Learning Fundamentals (Google Cloud)": {
+        "link": "https://coursera.org/learn/gcp-big-data-ml-fundamentals"
+    },
+    "Google Cloud Platform Fundamentals for AWS Professionals (Google Cloud)": {
+        "link": "https://coursera.org/learn/gcp-fundamentals-aws"
+    },
+    "Google Cloud Platform Fundamentals: Core Infrastructure (Google Cloud)": {
+        "link": "https://coursera.org/learn/gcp-fundamentals"
+    },
+    "Graph Analytics for Big Data (University of California San Diego)": {
+        "link": "https://coursera.org/learn/big-data-graph-analytics"
+    },
+    "Graph Search, Shortest Paths, and Data Structures (Stanford University)": {
+        "link": "https://coursera.org/learn/algorithms-graphs-data-structures"
+    },
+    "Greedy Algorithms, Minimum Spanning Trees, and Dynamic Programming (Stanford University)": {
+        "link": "https://coursera.org/learn/algorithms-greedy"
+    },
+    "Greening the Economy: Sustainable Cities (Lund University)": {
+        "link": "https://coursera.org/learn/gte-sustainable-cities"
+    },
+    "Guided Tour of Machine Learning in Finance (New York University Tandon School of Engineering)": {
+        "link": "https://coursera.org/learn/guided-tour-machine-learning-finance"
+    },
+    "HI-FIVE: Health Informatics For Innovation, Value & Enrichment (Administrative/IT Perspective) (Columbia University)": {
+        "link": "https://coursera.org/learn/hi-five-admin-it"
+    },
+    "HI-FIVE: Health Informatics For Innovation, Value & Enrichment (Clinical Perspective) (Columbia University)": {
+        "link": "https://coursera.org/learn/hi-five-clinical"
+    },
+    "Hacking and Patching (University of Colorado System)": {
+        "link": "https://coursera.org/learn/hacking-patching"
+    },
+    "Handheld AR App Development with Unity (Unity)": {
+        "link": "https://coursera.org/learn/handheld-ar"
+    },
+    "Hardware Description Languages for FPGA Design (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/fpga-hardware-description-languages"
+    },
+    "Hardware Security (University of Maryland, College Park)": {
+        "link": "https://coursera.org/learn/hardware-security"
+    },
+    "Home Networking Basics (Cisco)": {
+        "link": "https://coursera.org/learn/home-networking-basics"
+    },
+    "Homeland Security & Cybersecurity Connection - It's Not About the Terrorists (University of Colorado System)": {
+        "link": "https://coursera.org/learn/homeland-security-cybersecurity-connection"
+    },
+    "How Computers Work (University of London, Goldsmiths, University of London)": {
+        "link": "https://coursera.org/learn/how-computers-work"
+    },
+    "How Google does Machine Learning (Google Cloud)": {
+        "link": "https://coursera.org/learn/google-machine-learning"
+    },
+    "How Things Work: An Introduction to Physics (University of Virginia)": {
+        "link": "https://coursera.org/learn/how-things-work"
+    },
+    "How to Win a Data Science Competition: Learn from Top Kagglers (National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/competitive-data-science"
+    },
+    "Human-Centered Design: an Introduction (University of California San Diego)": {
+        "link": "https://coursera.org/learn/human-computer-interaction"
+    },
+    "Hybrid Cloud Infrastructure Foundations with Anthos (Google Cloud)": {
+        "link": "https://coursera.org/learn/hybrid-cloud-infrastructure-foundations-anthos"
+    },
+    "Hybrid Cloud Multi-Cluster with Anthos (Google Cloud)": {
+        "link": "https://coursera.org/learn/hybrid-cloud-multi-cluster-anthos"
+    },
+    "Hybrid Cloud Service Mesh with Anthos (Google Cloud)": {
+        "link": "https://coursera.org/learn/hybrid-cloud-service-mesh-anthos"
+    },
+    "I/O-efficient algorithms (EIT Digital )": {
+        "link": "https://coursera.org/learn/io-efficient-algorithms"
+    },
+    "IT Infrastructure and Emerging Trends (University of Minnesota)": {
+        "link": "https://coursera.org/learn/it-infrastructure-and-emerging-trends"
+    },
+    "Ideal Gases (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/ideal-gases"
+    },
+    "Identifying Security Vulnerabilities (University of California, Davis)": {
+        "link": "https://coursera.org/learn/identifying-security-vulnerabilities"
+    },
+    "Identifying Security Vulnerabilities in C/C++Programming (University of California, Davis)": {
+        "link": "https://coursera.org/learn/identifying-security-vulnerabilities-c-programming"
+    },
+    "Image Understanding with TensorFlow on GCP (Google Cloud)": {
+        "link": "https://coursera.org/learn/image-understanding-tensorflow-gcp"
+    },
+    "Image and Video Processing: From Mars to Hollywood with a Stop at the Hospital (Duke University)": {
+        "link": "https://coursera.org/learn/image-processing"
+    },
+    "Imagery, Automation, and Applications (University of California, Davis)": {
+        "link": "https://coursera.org/learn/gis-applications"
+    },
+    "Improving Deep Neural Networks: Hyperparameter tuning, Regularization and Optimization (deeplearning.ai)": {
+        "link": "https://coursera.org/learn/deep-neural-network"
+    },
+    "Industrial Biotechnology (University of Manchester   )": {
+        "link": "https://coursera.org/learn/industrial-biotech"
+    },
+    "Industrial IoT Markets and Security (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/industrial-iot-markets-security"
+    },
+    "Industrial IoT on Google Cloud Platform (Google Cloud)": {
+        "link": "https://coursera.org/learn/iiot-google-cloud-platform"
+    },
+    "Inferential and Predictive Statistics for Business (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/business-statistics"
+    },
+    "Information Security: Context and Introduction (University of London, Royal Holloway, University of London)": {
+        "link": "https://coursera.org/learn/information-security-data"
+    },
+    "Information Systems Auditing, Controls and Assurance (The Hong Kong University of Science and Technology)": {
+        "link": "https://coursera.org/learn/information-systems-audit"
+    },
+    "Information Theory (The Chinese University of Hong Kong)": {
+        "link": "https://coursera.org/learn/information-theory"
+    },
+    "Information Visualization: Advanced Techniques (New York University Tandon School of Engineering)": {
+        "link": "https://coursera.org/learn/information-visualization-advanced-techniques"
+    },
+    "Information Visualization: Applied Perception (New York University Tandon School of Engineering)": {
+        "link": "https://coursera.org/learn/information-visualization-applied-perception"
+    },
+    "Information Visualization: Foundations (New York University Tandon School of Engineering)": {
+        "link": "https://coursera.org/learn/information-visualization-fundamentals"
+    },
+    "Information Visualization: Programming with D3.js (New York University Tandon School of Engineering)": {
+        "link": "https://coursera.org/learn/information-visualization-programming-d3js"
+    },
+    "IngenierÃ­a de TrÃ¡fico (Pontificia Universidad CatÃ³lica de Chile)": {
+        "link": "https://coursera.org/learn/ingenieria-trafico"
+    },
+    "Initiation Ã  la programmation (en C++) (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/initiation-programmation-cpp"
+    },
+    "Initiation Ã  la programmation (en Java) (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/initiation-programmation-java"
+    },
+    "Innovating in a Digital World (Institut Mines-TÃ©lÃ©com)": {
+        "link": "https://coursera.org/learn/innovating-digital-world"
+    },
+    "Innovation & Entrepreneurship - From Basics to Open Innovation (EIT Digital )": {
+        "link": "https://coursera.org/learn/open-innovation-entrepreneurship"
+    },
+    "Innovation & Entrepreneurship - From Design Thinking to Funding (EIT Digital )": {
+        "link": "https://coursera.org/learn/design-thinking-entrepreneurship"
+    },
+    "Innovation Career Lessons from a Master (Technion - Israel Institute of Technology)": {
+        "link": "https://coursera.org/learn/startup-entrepreneurship-innovation-career-lessons"
+    },
+    "Innovation Management (Erasmus University Rotterdam)": {
+        "link": "https://coursera.org/learn/innovation-management"
+    },
+    "Innovation Through Design: Think, Make, Break, Repeat (The University of Sydney)": {
+        "link": "https://coursera.org/learn/innovation-through-design"
+    },
+    "Innovation and emerging technology: Be disruptive (Macquarie University)": {
+        "link": "https://coursera.org/learn/innovation-technology-be-disruptive"
+    },
+    "Innovation for Entrepreneurs: From Idea to Marketplace (University of Maryland, College Park)": {
+        "link": "https://coursera.org/learn/innovative-entrepreneur"
+    },
+    "Input and Interaction (University of California San Diego)": {
+        "link": "https://coursera.org/learn/interaction-techniques"
+    },
+    "Integrating Scripts for Scene Interactions (Unity)": {
+        "link": "https://coursera.org/learn/integrating-scripts-for-scene-interactions"
+    },
+    "Intelligent Machining (University at Buffalo, The State University of New York)": {
+        "link": "https://coursera.org/learn/intelligent-machining"
+    },
+    "IntelÂ® Network Academy - Network Transformation 102 (Intel)": {
+        "link": "https://coursera.org/learn/network-transformation-102"
+    },
+    "Interacting with the System and Managing Memory (Duke University)": {
+        "link": "https://coursera.org/learn/interacting-system-managing-memory"
+    },
+    "Interactive Computer Graphics (The University of Tokyo)": {
+        "link": "https://coursera.org/learn/interactive-computer-graphics"
+    },
+    "Interfacing with the Arduino (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/interface-with-arduino"
+    },
+    "Interfacing with the Raspberry Pi (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/raspberry-pi-interface"
+    },
+    "Intermediate Object-Oriented Programming for Unity Games (University of Colorado System)": {
+        "link": "https://coursera.org/learn/intermediate-object-oriented-programming-unity-games"
+    },
+    "Internet of Things Capstone V2: Build a Mobile Surveillance System (University of California San Diego)": {
+        "link": "https://coursera.org/learn/internet-of-things-capstone-version2"
+    },
+    "Internet of Things Capstone: Build a Mobile Surveillance System (University of California San Diego)": {
+        "link": "https://coursera.org/learn/internet-of-things-capstone"
+    },
+    "Internet of Things V2: DragonBoardâ¢ bring up and community ecosystem (University of California San Diego)": {
+        "link": "https://coursera.org/learn/internet-of-things-dragonboard-version2"
+    },
+    "Internet of Things V2: Setting up and Using Cloud Services (University of California San Diego)": {
+        "link": "https://coursera.org/learn/internet-of-things-cloud-services-version2"
+    },
+    "Internet of Things: Communication Technologies (University of California San Diego)": {
+        "link": "https://coursera.org/learn/internet-of-things-communication"
+    },
+    "Internet of Things: How did we get here? (University of California San Diego)": {
+        "link": "https://coursera.org/learn/internet-of-things-history"
+    },
+    "Internet of Things: Multimedia Technologies (University of California San Diego)": {
+        "link": "https://coursera.org/learn/internet-of-things-multimedia"
+    },
+    "Internet of Things: Sensing and Actuation From Devices (University of California San Diego)": {
+        "link": "https://coursera.org/learn/internet-of-things-sensing-actuation"
+    },
+    "Internet of Things: Setting Up Your DragonBoardâ¢ Development Platform (University of California San Diego)": {
+        "link": "https://coursera.org/learn/internet-of-things-dragonboard"
+    },
+    "Interpersonal Communication for Engineering Leaders (Rice University)": {
+        "link": "https://coursera.org/learn/interpersonal-communication"
+    },
+    "Intro to Acoustics (Part 1) (Korea Advanced Institute of Science and Technology(KAIST))": {
+        "link": "https://coursera.org/learn/intro-to-acoustics"
+    },
+    "Intro to Digital Manufacturing with Autodesk Fusion 360 (Autodesk)": {
+        "link": "https://coursera.org/learn/introduction-digital-manufacturing-fusion-360"
+    },
+    "Intro to TensorFlow (Google Cloud)": {
+        "link": "https://coursera.org/learn/intro-tensorflow"
+    },
+    "IntroducciÃ³n a la programaciÃ³n orientada a objetos en Java (Universidad de los Andes)": {
+        "link": "https://coursera.org/learn/introduccion-programacion-java"
+    },
+    "Introduction and Programming with IoT Boards (Pohang University of Science and Technology)": {
+        "link": "https://coursera.org/learn/introduction-iot-boards"
+    },
+    "Introduction to Acoustics (Part 2) (Korea Advanced Institute of Science and Technology(KAIST))": {
+        "link": "https://coursera.org/learn/intro-to-acoustics-2"
+    },
+    "Introduction to Advanced Vibrations (Korea Advanced Institute of Science and Technology(KAIST))": {
+        "link": "https://coursera.org/learn/introduction-advanced-vibrations"
+    },
+    "Introduction to Android graphics (Imperial College London)": {
+        "link": "https://coursera.org/learn/intro-android-graphics"
+    },
+    "Introduction to Applied Machine Learning (Alberta Machine Intelligence Institute)": {
+        "link": "https://coursera.org/learn/machine-learning-applied"
+    },
+    "Introduction to Architecting Smart IoT Devices (EIT Digital )": {
+        "link": "https://coursera.org/learn/iot-devices"
+    },
+    "Introduction to Artificial Intelligence (AI) (IBM)": {
+        "link": "https://coursera.org/learn/introduction-to-ai"
+    },
+    "Introduction to Augmented Reality and ARCore (Google AR & VR)": {
+        "link": "https://coursera.org/learn/ar"
+    },
+    "Introduction to Basic Vibrations (Korea Advanced Institute of Science and Technology(KAIST))": {
+        "link": "https://coursera.org/learn/introduction-basic-vibrations"
+    },
+    "Introduction to Big Data (University of California San Diego)": {
+        "link": "https://coursera.org/learn/big-data-introduction"
+    },
+    "Introduction to C# Programming and Unity (University of Colorado System)": {
+        "link": "https://coursera.org/learn/introduction-programming-unity"
+    },
+    "Introduction to CAD, CAM, and Practical CNC Machining (Autodesk)": {
+        "link": "https://coursera.org/learn/introduction-cad-cam-practical-cnc-machining"
+    },
+    "Introduction to Calculus (The University of Sydney)": {
+        "link": "https://coursera.org/learn/introduction-to-calculus"
+    },
+    "Introduction to Cisco Networking (Cisco)": {
+        "link": "https://coursera.org/learn/cisco-networking-introduction"
+    },
+    "Introduction to Computer Programming (University of London, Goldsmiths, University of London)": {
+        "link": "https://coursera.org/learn/introduction-to-computer-programming"
+    },
+    "Introduction to Computer Vision with Watson and OpenCV (IBM)": {
+        "link": "https://coursera.org/learn/introduction-computer-vision-watson-opencv"
+    },
+    "Introduction to Cyber Attacks (New York University Tandon School of Engineering)": {
+        "link": "https://coursera.org/learn/intro-cyber-attacks"
+    },
+    "Introduction to Cybersecurity Tools & Cyber Attacks (IBM)": {
+        "link": "https://coursera.org/learn/introduction-cybersecurity-cyber-attacks"
+    },
+    "Introduction to Data Science in Python (University of Michigan)": {
+        "link": "https://coursera.org/learn/python-data-analysis"
+    },
+    "Introduction to Deep Learning & Neural Networks with Keras (IBM)": {
+        "link": "https://coursera.org/learn/introduction-to-deep-learning-with-keras"
+    },
+    "Introduction to Deep Learning (National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/intro-to-deep-learning"
+    },
+    "Introduction to Electronics (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/electronics"
+    },
+    "Introduction to Embedded Systems Software and Development Environments (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/introduction-embedded-systems"
+    },
+    "Introduction to Engineering Mechanics (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/engineering-mechanics-statics"
+    },
+    "Introduction to Enterprise Computing (IBM)": {
+        "link": "https://coursera.org/learn/introduction-enterprise-computing"
+    },
+    "Introduction to Enumerative Combinatorics (National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/enumerative-combinatorics"
+    },
+    "Introduction to FPGA Design for Embedded Systems (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/intro-fpga-design-embedded-systems"
+    },
+    "Introduction to Game Development (Michigan State University)": {
+        "link": "https://coursera.org/learn/game-development"
+    },
+    "Introduction to Git and GitHub (Google)": {
+        "link": "https://coursera.org/learn/introduction-git-github"
+    },
+    "Introduction to Graph Theory (University of California San Diego, National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/graphs"
+    },
+    "Introduction to High-Throughput Materials Development (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/high-throughput"
+    },
+    "Introduction to Household Water Treatment and Safe Storage (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/water-treatment"
+    },
+    "Introduction to Indoor Air Quality (The Hong Kong University of Science and Technology)": {
+        "link": "https://coursera.org/learn/intro-indoor-air-quality"
+    },
+    "Introduction to IntelÂ® Distribution of OpenVINOâ¢ toolkit for Computer Vision Applications (Intel)": {
+        "link": "https://coursera.org/learn/intel-openvino"
+    },
+    "Introduction to Machine Learning (Duke University)": {
+        "link": "https://coursera.org/learn/machine-learning-duke"
+    },
+    "Introduction to Neurohacking In R (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/neurohacking"
+    },
+    "Introduction to Ordinary Differential Equations (Korea Advanced Institute of Science and Technology(KAIST))": {
+        "link": "https://coursera.org/learn/ordinary-differential-equations"
+    },
+    "Introduction to Particle Accelerators (NPAP MOOC) (Lund University)": {
+        "link": "https://coursera.org/learn/introduction-particle-accelerators"
+    },
+    "Introduction to Power Electronics (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/power-electronics"
+    },
+    "Introduction to Probability and Data (Duke University)": {
+        "link": "https://coursera.org/learn/probability-intro"
+    },
+    "Introduction to Programming in Swift 5 (LearnQuest)": {
+        "link": "https://coursera.org/learn/swift-5-programming-introduction"
+    },
+    "Introduction to Programming with MATLAB (Vanderbilt University)": {
+        "link": "https://coursera.org/learn/matlab"
+    },
+    "Introduction to Public Health Engineering in Humanitarian Contexts (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/engineering-humanitarian"
+    },
+    "Introduction to Recommender Systems:  Non-Personalized and Content-Based (University of Minnesota)": {
+        "link": "https://coursera.org/learn/recommender-systems-introduction"
+    },
+    "Introduction to Satellite Communications (Institut Mines-TÃ©lÃ©com)": {
+        "link": "https://coursera.org/learn/satellite-communications"
+    },
+    "Introduction to Self-Driving Cars (University of Toronto)": {
+        "link": "https://coursera.org/learn/intro-self-driving-cars"
+    },
+    "Introduction to Software Product Management (University of Alberta)": {
+        "link": "https://coursera.org/learn/introduction-to-software-product-management"
+    },
+    "Introduction to Sustainability (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/sustainability"
+    },
+    "Introduction to Systems Engineering (UNSW Sydney (The University of New South Wales))": {
+        "link": "https://coursera.org/learn/systems-engineering"
+    },
+    "Introduction to TCP/IP (Yonsei University)": {
+        "link": "https://coursera.org/learn/tcpip"
+    },
+    "Introduction to TensorFlow for Artificial Intelligence, Machine Learning, and Deep Learning (deeplearning.ai)": {
+        "link": "https://coursera.org/learn/introduction-tensorflow"
+    },
+    "Introduction to Thermodynamics: Transferring Energy from Here to There (University of Michigan)": {
+        "link": "https://coursera.org/learn/thermodynamics-intro"
+    },
+    "Introduction to Virtual Reality (University of London, Goldsmiths, University of London)": {
+        "link": "https://coursera.org/learn/introduction-virtual-reality"
+    },
+    "Introduction to Web Development (University of California, Davis)": {
+        "link": "https://coursera.org/learn/web-development"
+    },
+    "Introduction to XR: VR, AR, and MR Foundations (Unity)": {
+        "link": "https://coursera.org/learn/xr-introduction"
+    },
+    "Introduction to advanced tomography (Technical University of Denmark (DTU))": {
+        "link": "https://coursera.org/learn/cinemaxe"
+    },
+    "Introduction to battery-management systems (University of Colorado System)": {
+        "link": "https://coursera.org/learn/battery-management-systems"
+    },
+    "Introduction to iOS App Development with Swift 5 (LearnQuest)": {
+        "link": "https://coursera.org/learn/ios-app-development-swift-5"
+    },
+    "Introduction to numerical analysis (National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/intro-to-numerical-analysis"
+    },
+    "Introduction to solar cells (Technical University of Denmark (DTU))": {
+        "link": "https://coursera.org/learn/solar-cells"
+    },
+    "Introduction to the Internet of Things and Embedded Systems (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/iot"
+    },
+    "Introduction Ã  la programmation orientÃ©e objet (en C++) (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/programmation-orientee-objet-cpp"
+    },
+    "Introduzione alla fisica sperimentale: elettromagnetismo, ottica, fisica moderna (Politecnico di Milano)": {
+        "link": "https://coursera.org/learn/fisica-sperimentale-fisica-moderna"
+    },
+    "Introduzione alla fisica sperimentale: meccanica, termodinamica (Politecnico di Milano)": {
+        "link": "https://coursera.org/learn/fisica-sperimentale-meccanica-termodinamica"
+    },
+    "IntroduÃ§Ã£o ao Controle Moderno (Instituto TecnolÃ³gico de AeronÃ¡utica)": {
+        "link": "https://coursera.org/learn/controle-moderno"
+    },
+    "IntroduÃ§Ã£o ao Teste de Software (Universidade de SÃ£o Paulo)": {
+        "link": "https://coursera.org/learn/intro-teste-de-software"
+    },
+    "IntroduÃ§Ã£o Ã  CiÃªncia da ComputaÃ§Ã£o com Python Parte 1 (Universidade de SÃ£o Paulo)": {
+        "link": "https://coursera.org/learn/ciencia-computacao-python-conceitos"
+    },
+    "IoT (Internet of Things) Wireless & Cloud Computing Emerging Technologies (Yonsei University)": {
+        "link": "https://coursera.org/learn/iot-wireless-cloud-computing"
+    },
+    "Java Programming: Arrays, Lists, and Structured Data (Duke University)": {
+        "link": "https://coursera.org/learn/java-programming-arrays-lists-data"
+    },
+    "Java Programming: Build a Recommendation System (Duke University)": {
+        "link": "https://coursera.org/learn/java-programming-recommender"
+    },
+    "Java Programming: Principles of Software Design (Duke University)": {
+        "link": "https://coursera.org/learn/java-programming-design-principles"
+    },
+    "Java Programming: Solving Problems with Software (Duke University)": {
+        "link": "https://coursera.org/learn/java-programming"
+    },
+    "Java for Android (Vanderbilt University)": {
+        "link": "https://coursera.org/learn/java-for-android"
+    },
+    "Julia Scientific Programming (University of Cape Town)": {
+        "link": "https://coursera.org/learn/julia-programming"
+    },
+    "Kinematics: Describing the Motions of Spacecraft (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/spacecraft-dynamics-kinematics"
+    },
+    "Kinetics: Studying Spacecraft Motion (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/spacecraft-dynamics-kinetics"
+    },
+    "Kotlin for Java Developers (JetBrains)": {
+        "link": "https://coursera.org/learn/kotlin-for-java-developers"
+    },
+    "Launching into Machine Learning (Google Cloud)": {
+        "link": "https://coursera.org/learn/launching-machine-learning"
+    },
+    "Leadership Through Design Innovation (Northwestern University)": {
+        "link": "https://coursera.org/learn/leadership-design-innovation"
+    },
+    "Lean Software Development (University of Minnesota)": {
+        "link": "https://coursera.org/learn/lean-software-development"
+    },
+    "Learn to Program: Crafting Quality Code (University of Toronto)": {
+        "link": "https://coursera.org/learn/program-code"
+    },
+    "Learn to Program: The Fundamentals (University of Toronto)": {
+        "link": "https://coursera.org/learn/learn-to-program"
+    },
+    "Leveraging Unstructured Data with Cloud Dataproc on Google Cloud Platform (Google Cloud)": {
+        "link": "https://coursera.org/learn/leveraging-unstructured-data-dataproc-gcp"
+    },
+    "Light Emitting Diodes and Semiconductor Lasers (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/leds-semiconductor-lasers"
+    },
+    "Lighting, Reflection, and Post Processing Effects (Unity)": {
+        "link": "https://coursera.org/learn/lighting-reflection-post-processing"
+    },
+    "Linear Circuits 1: DC Analysis (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/linear-circuits-dcanalysis"
+    },
+    "Linear Circuits 2: AC Analysis (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/linear-circuits-ac-analysis"
+    },
+    "Linear Regression and Modeling (Duke University)": {
+        "link": "https://coursera.org/learn/linear-regression-model"
+    },
+    "Linear Regression for Business Statistics (Rice University)": {
+        "link": "https://coursera.org/learn/linear-regression-business-statistics"
+    },
+    "Linear Regression in R for Public Health (Imperial College London)": {
+        "link": "https://coursera.org/learn/linear-regression-r-public-health"
+    },
+    "Linux Server Management and Security (University of Colorado System)": {
+        "link": "https://coursera.org/learn/linux-server-management-security"
+    },
+    "Linux Tools for Developers (The Linux Foundation)": {
+        "link": "https://coursera.org/learn/linux-tools-for-developers"
+    },
+    "Linux for Developers (The Linux Foundation)": {
+        "link": "https://coursera.org/learn/linux-for-developers"
+    },
+    "Low Poly Art For Video Games (Michigan State University)": {
+        "link": "https://coursera.org/learn/low-poly-art-video-games"
+    },
+    "MBSE: Model-Based Systems Engineering (University at Buffalo, The State University of New York)": {
+        "link": "https://coursera.org/learn/mbse"
+    },
+    "MOS Transistors (Columbia University)": {
+        "link": "https://coursera.org/learn/mosfet"
+    },
+    "MRI Fundamentals (Korea Advanced Institute of Science and Technology(KAIST))": {
+        "link": "https://coursera.org/learn/mri-fundamentals"
+    },
+    "Machine Design Part I (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/machine-design1"
+    },
+    "Machine Learning (Stanford University)": {
+        "link": "https://coursera.org/learn/machine-learning"
+    },
+    "Machine Learning Algorithms: Supervised Learning Tip to Tail (Alberta Machine Intelligence Institute)": {
+        "link": "https://coursera.org/learn/machine-learning-classification-algorithms"
+    },
+    "Machine Learning Foundations: A Case Study Approach (University of Washington)": {
+        "link": "https://coursera.org/learn/ml-foundations"
+    },
+    "Machine Learning Using SAS Viya (SAS)": {
+        "link": "https://coursera.org/learn/machine-learning-sas"
+    },
+    "Machine Learning With Big Data (University of California San Diego)": {
+        "link": "https://coursera.org/learn/big-data-machine-learning"
+    },
+    "Machine Learning for All (University of London)": {
+        "link": "https://coursera.org/learn/uol-machine-learning-for-all"
+    },
+    "Machine Learning for Business Professionals (Google Cloud)": {
+        "link": "https://coursera.org/learn/machine-learning-business-professionals"
+    },
+    "Machine Learning for Data Analysis (Wesleyan University)": {
+        "link": "https://coursera.org/learn/machine-learning-data-analysis"
+    },
+    "Machine Learning with Python (IBM)": {
+        "link": "https://coursera.org/learn/machine-learning-with-python"
+    },
+    "Machine Learning: Classification (University of Washington)": {
+        "link": "https://coursera.org/learn/ml-classification"
+    },
+    "Machine Learning: Clustering & Retrieval (University of Washington)": {
+        "link": "https://coursera.org/learn/ml-clustering-and-retrieval"
+    },
+    "Machine Learning: Regression (University of Washington)": {
+        "link": "https://coursera.org/learn/ml-regression"
+    },
+    "Magnetics for Power Electronic Converters (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/electronic-converters"
+    },
+    "Major Engineering Project Performance (University of Leeds)": {
+        "link": "https://coursera.org/learn/major-engineering-project-performance"
+    },
+    "Major Engineering Projects: Governance, Risk and Scope (University of Leeds)": {
+        "link": "https://coursera.org/learn/major-engineering-projects"
+    },
+    "Making Your First Virtual Reality Game (University of London, Goldsmiths, University of London)": {
+        "link": "https://coursera.org/learn/making-virtual-reality-game"
+    },
+    "Management of Urban Infrastructures â part 1 (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/managing-urban-infrastructures-1"
+    },
+    "Managing Big Data in Clusters and Cloud Storage (Cloudera)": {
+        "link": "https://coursera.org/learn/cloud-storage-big-data-analysis-sql"
+    },
+    "Managing Big Data with MySQL (Duke University)": {
+        "link": "https://coursera.org/learn/analytics-mysql"
+    },
+    "Managing Data Analysis (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/managing-data-analysis"
+    },
+    "Managing Project Risks and Changes (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/project-risk-management"
+    },
+    "Manufacturing Process with Autodesk Fusion 360 (Autodesk)": {
+        "link": "https://coursera.org/learn/manufacturing-process-fusion-360"
+    },
+    "Mastering Digital Twins (EIT Digital )": {
+        "link": "https://coursera.org/learn/mastering-digital-twins"
+    },
+    "Mastering Software Development in R Capstone (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/r-capstone"
+    },
+    "Mastering Statics (The Hong Kong University of Science and Technology)": {
+        "link": "https://coursera.org/learn/mastering-statics"
+    },
+    "Mastering bitumen for better roads and innovative applications (Ãcole des Ponts ParisTech)": {
+        "link": "https://coursera.org/learn/mastering-bitumen"
+    },
+    "Mastering the Software Engineering Interview (University of California San Diego)": {
+        "link": "https://coursera.org/learn/cs-tech-interview"
+    },
+    "Material Behavior (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/material-behavior"
+    },
+    "Material Processing (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/material-science-engineering"
+    },
+    "Materials Data Sciences and Informatics (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/material-informatics"
+    },
+    "Materials Science: 10 Things Every Engineer Should Know (University of California, Davis)": {
+        "link": "https://coursera.org/learn/materials-science"
+    },
+    "Mathematical Biostatistics Boot Camp 1 (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/biostatistics"
+    },
+    "Mathematical Foundations for Cryptography (University of Colorado System)": {
+        "link": "https://coursera.org/learn/mathematical-foundations-cryptography"
+    },
+    "Mathematical Game Theory (Saint Petersburg State University)": {
+        "link": "https://coursera.org/learn/mathematical-game-theory"
+    },
+    "Mathematical Thinking in Computer Science (University of California San Diego, National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/what-is-a-proof"
+    },
+    "Mathematics for Computer Science (University of London, Goldsmiths, University of London)": {
+        "link": "https://coursera.org/learn/mathematics-for-computer-science"
+    },
+    "Mathematics for Machine Learning: Linear Algebra (Imperial College London)": {
+        "link": "https://coursera.org/learn/linear-algebra-machine-learning"
+    },
+    "Mathematics for Machine Learning: Multivariate Calculus (Imperial College London)": {
+        "link": "https://coursera.org/learn/multivariate-calculus-machine-learning"
+    },
+    "Mathematics for Machine Learning: PCA (Imperial College London)": {
+        "link": "https://coursera.org/learn/pca-machine-learning"
+    },
+    "Matrix Algebra for Engineers (The Hong Kong University of Science and Technology)": {
+        "link": "https://coursera.org/learn/matrix-algebra-engineers"
+    },
+    "Matrix Factorization and Advanced Techniques (University of Minnesota)": {
+        "link": "https://coursera.org/learn/matrix-factorization"
+    },
+    "Matrix Methods (University of Minnesota)": {
+        "link": "https://coursera.org/learn/matrix-methods"
+    },
+    "Meaningful Predictive Modeling (University of California San Diego)": {
+        "link": "https://coursera.org/learn/meaningful-predictive-modeling"
+    },
+    "Mechanics of Materials I: Fundamentals of Stress & Strain and Axial Loading (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/mechanics-1"
+    },
+    "Mechanics of Materials II: Thin-Walled Pressure Vessels and Torsion (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/mechanics2"
+    },
+    "Mechanics of Materials III: Beam Bending (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/beam-bending"
+    },
+    "Mechanics of Materials IV: Deflections, Buckling, Combined Loading & Failure Theories (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/materials-structures"
+    },
+    "Mechanics: Motion, Forces, Energy and Gravity, from Particles to Planets (UNSW Sydney (The University of New South Wales))": {
+        "link": "https://coursera.org/learn/mechanics-particles-planets"
+    },
+    "Medical Applications of Particle Accelerators (NPAP MOOC) (Lund University)": {
+        "link": "https://coursera.org/learn/medical-applications-particle-accelerators"
+    },
+    "Metagenomics applied to surveillance of pathogens and antimicrobial resistance (Technical University of Denmark (DTU))": {
+        "link": "https://coursera.org/learn/metagenomics"
+    },
+    "Methods for Solving Problems (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/mind-machine-problem-solving-methods"
+    },
+    "Methods of Surface Analysis (National Research Nuclear University MEPhI)": {
+        "link": "https://coursera.org/learn/methods-surface-analysis"
+    },
+    "Mitigating Security Vulnerabilities on Google Cloud Platform (Google Cloud)": {
+        "link": "https://coursera.org/learn/mitigating-security-vulnerabilites-gcp"
+    },
+    "Mobile VR App Development with Unity (Unity)": {
+        "link": "https://coursera.org/learn/mobile-vr-app-development-unity"
+    },
+    "MobilitÃ©s et vÃ©hicules Ã©lectriques (Ãcole des Ponts ParisTech)": {
+        "link": "https://coursera.org/learn/mobilites-vehicules-electriques"
+    },
+    "Model Thinking (University of Michigan)": {
+        "link": "https://coursera.org/learn/model-thinking"
+    },
+    "Modeling and Debugging Embedded Systems (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/modeling-debugging-embedded-systems"
+    },
+    "Modern Robotics, Course 1:  Foundations of Robot Motion (Northwestern University)": {
+        "link": "https://coursera.org/learn/modernrobotics-course1"
+    },
+    "Modern Robotics, Course 2:  Robot Kinematics (Northwestern University)": {
+        "link": "https://coursera.org/learn/modernrobotics-course2"
+    },
+    "Modern Robotics, Course 3:  Robot Dynamics (Northwestern University)": {
+        "link": "https://coursera.org/learn/modernrobotics-course3"
+    },
+    "Modern Robotics, Course 4:  Robot Motion Planning and Control (Northwestern University)": {
+        "link": "https://coursera.org/learn/modernrobotics-course4"
+    },
+    "Modern Robotics, Course 6:  Capstone Project, Mobile Manipulation (Northwestern University)": {
+        "link": "https://coursera.org/learn/modernrobotics-course6"
+    },
+    "More C# Programming and Unity (University of Colorado System)": {
+        "link": "https://coursera.org/learn/more-programming-unity"
+    },
+    "Motion Planning for Self-Driving Cars (University of Toronto)": {
+        "link": "https://coursera.org/learn/motion-planning-self-driving-cars"
+    },
+    "Motores grÃ¡ficos en videojuegos: game engine (Universitat AutÃ²noma de Barcelona)": {
+        "link": "https://coursera.org/learn/videojuegos-engine"
+    },
+    "Motors and Motor Control Circuits (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/motors-circuits-design"
+    },
+    "Multi-Axis CNC Toolpaths (Autodesk)": {
+        "link": "https://coursera.org/learn/multi-axis-cnc-toolpaths"
+    },
+    "Multiplatform Mobile App Development with NativeScript (The Hong Kong University of Science and Technology)": {
+        "link": "https://coursera.org/learn/nativescript"
+    },
+    "Multiplatform Mobile App Development with React Native (The Hong Kong University of Science and Technology)": {
+        "link": "https://coursera.org/learn/react-native"
+    },
+    "Multiplatform Mobile App Development with Web Technologies: Ionic and Cordova (The Hong Kong University of Science and Technology)": {
+        "link": "https://coursera.org/learn/ionic-cordova"
+    },
+    "Municipal Solid Waste Management in Developing Countries (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/solid-waste-management"
+    },
+    "MÃ©canique : Solide IndÃ©formable (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/mecanique-solide"
+    },
+    "MÃ©canique Lagrangienne (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/mecanique-lagrangienne"
+    },
+    "MÃ©canique de Newton (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/mecanique-newton"
+    },
+    "MÃ©canique du point matÃ©riel (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/mecanique-point-materiel"
+    },
+    "MÃ©canique quantique (Ãcole Polytechnique)": {
+        "link": "https://coursera.org/learn/mecanique-quantique"
+    },
+    "NPC Programming (Unity)": {
+        "link": "https://coursera.org/learn/npc-programming"
+    },
+    "Nanophotonics and Detectors (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/nanophotonics-detectors"
+    },
+    "Nanotechnology and Nanosensors, Part 2 (Technion - Israel Institute of Technology)": {
+        "link": "https://coursera.org/learn/nanotechnology2"
+    },
+    "Nanotechnology and Nanosensors, Part1 (Technion - Israel Institute of Technology)": {
+        "link": "https://coursera.org/learn/nanotechnology1"
+    },
+    "Nanotechnology: A Makerâs Course (Duke University, North Carolina State University, The University of North Carolina at Chapel Hill)": {
+        "link": "https://coursera.org/learn/nanotechnology"
+    },
+    "Natural Attenuation of Groundwater Contaminants: New Paradigms, Technologies, and Applications (Rice University)": {
+        "link": "https://coursera.org/learn/natural-attenuation-of-groundwater-contaminants"
+    },
+    "Natural Gas (University at Buffalo, The State University of New York)": {
+        "link": "https://coursera.org/learn/natural-gas"
+    },
+    "Natural Language Processing (National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/language-processing"
+    },
+    "Natural Language Processing in TensorFlow (deeplearning.ai)": {
+        "link": "https://coursera.org/learn/natural-language-processing-tensorflow"
+    },
+    "Nearest Neighbor Collaborative Filtering (University of Minnesota)": {
+        "link": "https://coursera.org/learn/collaborative-filtering"
+    },
+    "Network Analysis in Systems Biology (Icahn School of Medicine at Mount Sinai)": {
+        "link": "https://coursera.org/learn/network-biology"
+    },
+    "Network Protocols and Architecture (Cisco)": {
+        "link": "https://coursera.org/learn/network-protocols-architecture"
+    },
+    "Network Security & Database Vulnerabilities (IBM)": {
+        "link": "https://coursera.org/learn/network-security-database-vulnerabilities"
+    },
+    "Networking and Security Architecture with VMware NSX (VMware)": {
+        "link": "https://coursera.org/learn/networking-security-architecture-vmware-nsx"
+    },
+    "Networking and Security in iOS Applications (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/security"
+    },
+    "Networking in GCP: Defining and Implementing Networks (Google Cloud)": {
+        "link": "https://coursera.org/learn/networking-gcp-defining-implementing-networks"
+    },
+    "Networking in GCP: Hybrid Connectivity and Network Management (Google Cloud)": {
+        "link": "https://coursera.org/learn/networking-gcp-hybrid-connectivity-network-management"
+    },
+    "Networks Illustrated: Principles without Calculus (Princeton University)": {
+        "link": "https://coursera.org/learn/networks-illustrated"
+    },
+    "Networks and Communications Security ((ISC)Â²)": {
+        "link": "https://coursera.org/learn/network-security-communications-sscp"
+    },
+    "Neural Networks and Deep Learning (deeplearning.ai)": {
+        "link": "https://coursera.org/learn/neural-networks-deep-learning"
+    },
+    "New Product Development - develop your own new product (Technion - Israel Institute of Technology)": {
+        "link": "https://coursera.org/learn/new-product-development"
+    },
+    "NoSQL systems (Universidad Nacional AutÃ³noma de MÃ©xico)": {
+        "link": "https://coursera.org/learn/nosql-databases"
+    },
+    "Non-Equilibrium Applications of Statistical Thermodynamics (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/stats-thermo-non-equilibrium-applications"
+    },
+    "Nuclear Reactor Physics Basics (National Research Nuclear University MEPhI)": {
+        "link": "https://coursera.org/learn/nuclear-reactor-physics-basics"
+    },
+    "Number Theory and Cryptography (University of California San Diego, National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/number-theory-cryptography"
+    },
+    "Object Oriented Programming in Java (University of California San Diego)": {
+        "link": "https://coursera.org/learn/object-oriented-java"
+    },
+    "Object-Oriented Data Structures in C++ (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/cs-fundamentals-1"
+    },
+    "Object-Oriented Design (University of Alberta)": {
+        "link": "https://coursera.org/learn/object-oriented-design"
+    },
+    "Oil & Gas Industry Operations and Markets (Duke University)": {
+        "link": "https://coursera.org/learn/oilandgas"
+    },
+    "Open Source Software Development Methods (The Linux Foundation)": {
+        "link": "https://coursera.org/learn/open-source-software-development-methods"
+    },
+    "Open Source tools for Data Science (IBM)": {
+        "link": "https://coursera.org/learn/open-source-tools-for-data-science"
+    },
+    "Operating Systems and You: Becoming a Power User (Google)": {
+        "link": "https://coursera.org/learn/os-power-user"
+    },
+    "Operations Analytics (University of Pennsylvania)": {
+        "link": "https://coursera.org/learn/wharton-operations-analytics"
+    },
+    "Operations Management: Analysis and Improvement Methods (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/operations-management"
+    },
+    "Operations Management: Strategy and Quality Management for the Digital Age (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/process-improvement"
+    },
+    "Optical Efficiency and Resolution (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/optical-efficiency-and-resolution"
+    },
+    "Optimizing Machine Learning Performance (Alberta Machine Intelligence Institute)": {
+        "link": "https://coursera.org/learn/optimize-machine-learning-model-performance"
+    },
+    "Oral Communication for Engineering Leaders (Rice University)": {
+        "link": "https://coursera.org/learn/oral-communication"
+    },
+    "Ordered Data Structures (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/cs-fundamentals-2"
+    },
+    "Organic Solar Cells - Theory and Practice (Technical University of Denmark (DTU))": {
+        "link": "https://coursera.org/learn/solar-cell"
+    },
+    "Our Energy Future (University of California San Diego)": {
+        "link": "https://coursera.org/learn/future-of-energy"
+    },
+    "Overview of Advanced Methods of Reinforcement Learning in Finance (New York University Tandon School of Engineering)": {
+        "link": "https://coursera.org/learn/advanced-methods-reinforcement-learning-finance"
+    },
+    "Packet Switching Networks and Algorithms (University of Colorado System)": {
+        "link": "https://coursera.org/learn/packet-switching-networks-algorithms"
+    },
+    "Palo Alto Networks Cybersecurity Essentials I (Palo Alto Networks)": {
+        "link": "https://coursera.org/learn/cybersecurity-essentials-1"
+    },
+    "Palo Alto Networks Cybersecurity Gateway I (Palo Alto Networks)": {
+        "link": "https://coursera.org/learn/cybersecurity-gateway-1"
+    },
+    "Parallel Programming in Java (Rice University)": {
+        "link": "https://coursera.org/learn/parallel-programming-in-java"
+    },
+    "Parallel programming (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/parprog1"
+    },
+    "Patenting in Biotechnology (Technical University of Denmark (DTU), Copenhagen Business School)": {
+        "link": "https://coursera.org/learn/patenting-bio-ipr"
+    },
+    "Pattern Discovery in Data Mining (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/data-patterns"
+    },
+    "Peer-to-Peer Protocols and Local Area Networks (University of Colorado System)": {
+        "link": "https://coursera.org/learn/peer-to-peer-protocols-local-area-networks"
+    },
+    "Performance Optimization in Unity (Unity)": {
+        "link": "https://coursera.org/learn/performance-optimization-unity"
+    },
+    "Performing Network, Path, and Text Analyses in SAS Visual Analytics (SAS)": {
+        "link": "https://coursera.org/learn/network-path-text-analyses-sas-va"
+    },
+    "Photovoltaic solar energy (Ãcole Polytechnique)": {
+        "link": "https://coursera.org/learn/photovoltaic-solar-energy"
+    },
+    "Physics of silicon solar cells (Ãcole Polytechnique)": {
+        "link": "https://coursera.org/learn/physics-silicon-solar-cells"
+    },
+    "Planning & Design of Sanitation Systems and Technologies (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/sanitation"
+    },
+    "Plant Bioinformatics (University of Toronto)": {
+        "link": "https://coursera.org/learn/plant-bioinformatics"
+    },
+    "Plant Bioinformatics Capstone (University of Toronto)": {
+        "link": "https://coursera.org/learn/plant-bioinformatics-capstone"
+    },
+    "Plastic electronics (Ãcole Polytechnique)": {
+        "link": "https://coursera.org/learn/plastic-electronics"
+    },
+    "Pointers, Arrays, and Recursion (Duke University)": {
+        "link": "https://coursera.org/learn/pointers-arrays-recursion"
+    },
+    "Power and Sample Size for Multilevel and Longitudinal Study Designs (University of Florida)": {
+        "link": "https://coursera.org/learn/power-sample-size"
+    },
+    "Practical Machine Learning (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/practical-machine-learning"
+    },
+    "Practical Machine Learning on H2O (H2O)": {
+        "link": "https://coursera.org/learn/machine-learning-h2o"
+    },
+    "Practical Reinforcement Learning (National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/practical-rl"
+    },
+    "Practical Time Series Analysis (The State University of New York)": {
+        "link": "https://coursera.org/learn/practical-time-series-analysis"
+    },
+    "Prediction and Control with Function Approximation (University of Alberta, Alberta Machine Intelligence Institute)": {
+        "link": "https://coursera.org/learn/prediction-control-function-approximation"
+    },
+    "Predictive Analytics and Data Mining (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/predictive-analytics-data-mining"
+    },
+    "Predictive Modeling and Analytics (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/predictive-modeling-analytics"
+    },
+    "Predictive Modeling and Machine Learning with MATLAB (MathWorks)": {
+        "link": "https://coursera.org/learn/predictive-modeling-machine-learning"
+    },
+    "Preparing for the AP Physics 1 Exam (University of Houston System)": {
+        "link": "https://coursera.org/learn/ap-physics-1"
+    },
+    "Pressure, Force, Motion, and Humidity Sensors (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/pressure-force-motion-humidity-sensors"
+    },
+    "Principles of Computing (Part 1) (Rice University)": {
+        "link": "https://coursera.org/learn/principles-of-computing-1"
+    },
+    "Principles of Computing (Part 2) (Rice University)": {
+        "link": "https://coursera.org/learn/principles-of-computing-2"
+    },
+    "Principles of Game Design (Michigan State University)": {
+        "link": "https://coursera.org/learn/gamedesign"
+    },
+    "Principles of Secure Coding (University of California, Davis)": {
+        "link": "https://coursera.org/learn/secure-coding-principles"
+    },
+    "Proactive Computer Security (University of Colorado System)": {
+        "link": "https://coursera.org/learn/proactive-computer-security"
+    },
+    "Probabilistic Graphical Models 1: Representation (Stanford University)": {
+        "link": "https://coursera.org/learn/probabilistic-graphical-models"
+    },
+    "Probabilistic Graphical Models 2: Inference (Stanford University)": {
+        "link": "https://coursera.org/learn/probabilistic-graphical-models-2-inference"
+    },
+    "Probabilistic Graphical Models 3: Learning (Stanford University)": {
+        "link": "https://coursera.org/learn/probabilistic-graphical-models-3-learning"
+    },
+    "Probability and Statistics: To p or not to p? (University of London)": {
+        "link": "https://coursera.org/learn/probability-statistics"
+    },
+    "Problem Solving Using Computational Thinking (University of Michigan)": {
+        "link": "https://coursera.org/learn/compthinking"
+    },
+    "Problem Solving, Python Programming, and Video Games (University of Alberta)": {
+        "link": "https://coursera.org/learn/problem-solving-programming-video-games"
+    },
+    "Process Mining: Data science in Action (Eindhoven University of Technology)": {
+        "link": "https://coursera.org/learn/process-mining"
+    },
+    "Processamento Digital de Sinais - Amostragem (Universidade Estadual de Campinas)": {
+        "link": "https://coursera.org/learn/pds"
+    },
+    "Production Machine Learning Systems (Google Cloud)": {
+        "link": "https://coursera.org/learn/gcp-production-ml-systems"
+    },
+    "ProgramaciÃ³n Orientada a Objetos con Python (Universidad Austral)": {
+        "link": "https://coursera.org/learn/programacion-python-objetos"
+    },
+    "Programming Foundations with JavaScript, HTML and CSS (Duke University)": {
+        "link": "https://coursera.org/learn/duke-programming-web"
+    },
+    "Programming Fundamentals (Duke University)": {
+        "link": "https://coursera.org/learn/programming-fundamentals"
+    },
+    "Programming Languages, Part A (University of Washington)": {
+        "link": "https://coursera.org/learn/programming-languages"
+    },
+    "Programming Languages, Part B (University of Washington)": {
+        "link": "https://coursera.org/learn/programming-languages-part-b"
+    },
+    "Programming Languages, Part C (University of Washington)": {
+        "link": "https://coursera.org/learn/programming-languages-part-c"
+    },
+    "Programming Mobile Applications for Android Handheld Systems: Part 1 (University of Maryland, College Park)": {
+        "link": "https://coursera.org/learn/android-programming"
+    },
+    "Programming Mobile Applications for Android Handheld Systems: Part 2 (University of Maryland, College Park)": {
+        "link": "https://coursera.org/learn/android-programming-2"
+    },
+    "Programming for Everybody (Getting Started with Python) (University of Michigan)": {
+        "link": "https://coursera.org/learn/python"
+    },
+    "Programming for Level Design (Unity)": {
+        "link": "https://coursera.org/learn/programming-level-design"
+    },
+    "Programming for the Internet of Things Project (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/internet-of-things-project"
+    },
+    "Programming with Cloud IoT Platforms (Pohang University of Science and Technology)": {
+        "link": "https://coursera.org/learn/cloud-iot-platform"
+    },
+    "Project Execution (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/project-execution"
+    },
+    "Project Management Project (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/project-management-capstone"
+    },
+    "Project Management: The Basics for Success (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/project-management-basics"
+    },
+    "Project Planning (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/project-planning-1"
+    },
+    "Project Planning and Machine Learning (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/industrial-iot-project-planning-machine-learning"
+    },
+    "Project Practicum with Multiple Projects (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/project-practicum-with-multiple-projects"
+    },
+    "Project: Basic Image Classification with TensorFlow (Rhyme)": {
+        "link": "https://coursera.org/learn/tensorflow-beginner-basic-image-classification"
+    },
+    "Project: Data Analysis in R with dplyr (Rhyme)": {
+        "link": "https://coursera.org/learn/introduction-to-dplyr"
+    },
+    "Project: Multiple Linear Regression with scikit-learn (Rhyme)": {
+        "link": "https://coursera.org/learn/scikit-learn-multiple-linear-regression"
+    },
+    "Project: Predicting House Prices with Regression using TensorFlow (Rhyme)": {
+        "link": "https://coursera.org/learn/tensorflow-beginner-predicting-house-prices-regression"
+    },
+    "Projet de programmation (en Java) (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/projet-programmation-java"
+    },
+    "Projeto Aplicado - IntroduÃ§Ã£o a GestÃ£o de Projetos (Universidade de SÃ£o Paulo, University of California, Irvine)": {
+        "link": "https://coursera.org/learn/iniciacao-planejamento-de-projetos"
+    },
+    "Protecting Business Innovations via Patent (The Hong Kong University of Science and Technology)": {
+        "link": "https://coursera.org/learn/protect-business-innovations-patent"
+    },
+    "Protecting the World: Introducing Corrosion Science and Engineering (University of Manchester   )": {
+        "link": "https://coursera.org/learn/corrosion"
+    },
+    "Prototyping and Design (University of Minnesota)": {
+        "link": "https://coursera.org/learn/prototyping-design"
+    },
+    "Python Basics (University of Michigan)": {
+        "link": "https://coursera.org/learn/python-basics"
+    },
+    "Python Classes and Inheritance (University of Michigan)": {
+        "link": "https://coursera.org/learn/python-classes-inheritance"
+    },
+    "Python Data Analysis (Rice University)": {
+        "link": "https://coursera.org/learn/python-analysis"
+    },
+    "Python Data Representations (Rice University)": {
+        "link": "https://coursera.org/learn/python-representation"
+    },
+    "Python Data Structures (University of Michigan)": {
+        "link": "https://coursera.org/learn/python-data"
+    },
+    "Python Data Visualization (Rice University)": {
+        "link": "https://coursera.org/learn/python-visualization"
+    },
+    "Python Functions, Files, and Dictionaries (University of Michigan)": {
+        "link": "https://coursera.org/learn/python-functions-files-dictionaries"
+    },
+    "Python Programming Essentials (Rice University)": {
+        "link": "https://coursera.org/learn/python-programming"
+    },
+    "Python Programming: A Concise Introduction (Wesleyan University)": {
+        "link": "https://coursera.org/learn/python-programming-introduction"
+    },
+    "Python Project: pillow, tesseract, and opencv (University of Michigan)": {
+        "link": "https://coursera.org/learn/python-project"
+    },
+    "Python and Machine Learning for Asset Management (EDHEC Business School)": {
+        "link": "https://coursera.org/learn/python-machine-learning-for-investment-management"
+    },
+    "Python and Machine-Learning for Asset Management with Alternative Data Sets (EDHEC Business School)": {
+        "link": "https://coursera.org/learn/machine-learning-asset-management-alternative-data"
+    },
+    "Python and Statistics for Financial Analysis (The Hong Kong University of Science and Technology)": {
+        "link": "https://coursera.org/learn/python-statistics-financial-analysis"
+    },
+    "Python for Data Science and AI (IBM)": {
+        "link": "https://coursera.org/learn/python-for-applied-data-science-ai"
+    },
+    "Python for Genomic Data Science (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/python-genomics"
+    },
+    "Quantitative Formal Modeling and Worst-Case Performance Analysis (EIT Digital )": {
+        "link": "https://coursera.org/learn/quantitative-formal-modeling-1"
+    },
+    "Quantitative Methods (University of Amsterdam)": {
+        "link": "https://coursera.org/learn/quantitative-methods"
+    },
+    "Quantitative Model Checking (EIT Digital )": {
+        "link": "https://coursera.org/learn/quantitative-model-checking"
+    },
+    "Quantum Mechanics (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/quantum-mechanics"
+    },
+    "Quantum Optics 1 : Single Photons (Ãcole Polytechnique)": {
+        "link": "https://coursera.org/learn/quantum-optics-single-photon"
+    },
+    "Quantum Optics 2 - Two photons and more (Ãcole Polytechnique)": {
+        "link": "https://coursera.org/learn/quantum-optics-two-photons"
+    },
+    "Rails with Active Record and Action Pack (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/rails-with-active-record"
+    },
+    "Rapid Gameplay Prototyping (Unity)": {
+        "link": "https://coursera.org/learn/rapid-gameplay-prototyping"
+    },
+    "Real-Time Cyber Threat Detection and Mitigation (New York University Tandon School of Engineering)": {
+        "link": "https://coursera.org/learn/real-time-cyber-threat-detection"
+    },
+    "Recent Advances in Freeform Electronics (Yonsei University)": {
+        "link": "https://coursera.org/learn/freeform-electronics"
+    },
+    "Recommendation Systems with TensorFlow on GCP (Google Cloud)": {
+        "link": "https://coursera.org/learn/recommendation-models-gcp"
+    },
+    "Recommender Systems Capstone (University of Minnesota)": {
+        "link": "https://coursera.org/learn/recommeder-systems-capstone"
+    },
+    "Regression Modeling in Practice (Wesleyan University)": {
+        "link": "https://coursera.org/learn/regression-modeling-practice"
+    },
+    "Regression Models (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/regression-models"
+    },
+    "Reinforcement Learning for Trading Strategies (New York Institute of Finance, Google Cloud)": {
+        "link": "https://coursera.org/learn/trading-strategies-reinforcement-learning"
+    },
+    "Reinforcement Learning in Finance (New York University Tandon School of Engineering)": {
+        "link": "https://coursera.org/learn/reinforcement-learning-in-finance"
+    },
+    "Relational database systems (Universidad Nacional AutÃ³noma de MÃ©xico)": {
+        "link": "https://coursera.org/learn/relational-database"
+    },
+    "Reliable Cloud Infrastructure: Design and Process (Google Cloud)": {
+        "link": "https://coursera.org/learn/cloud-infrastructure-design-process"
+    },
+    "Reliable Cloud Infrastructure: Design and Process en FranÃ§ais (Google Cloud)": {
+        "link": "https://coursera.org/learn/cloud-infrastructure-design-process-fr"
+    },
+    "Renewable Energy and Green Building Entrepreneurship (Duke University)": {
+        "link": "https://coursera.org/learn/renewable-energy-entrepreneurship"
+    },
+    "Requirements Elicitation: Artifact and Stakeholder Analysis (University of Colorado System)": {
+        "link": "https://coursera.org/learn/requirements-elicitation"
+    },
+    "Requirements Gathering for Secure Software Development (University of Colorado System)": {
+        "link": "https://coursera.org/learn/requirements-gathering-secure"
+    },
+    "Requirements Specifications: Goals and Conflict Analysis (University of Colorado System)": {
+        "link": "https://coursera.org/learn/requirements-specification-goals"
+    },
+    "Requirements Writing (UNSW Sydney (The University of New South Wales))": {
+        "link": "https://coursera.org/learn/requirements-writing"
+    },
+    "Responsive Web Design (University of London, Goldsmiths, University of London)": {
+        "link": "https://coursera.org/learn/responsive-web-design"
+    },
+    "Responsive Website Basics: Code with HTML, CSS, and JavaScript (University of London, Goldsmiths, University of London)": {
+        "link": "https://coursera.org/learn/website-coding"
+    },
+    "Responsive Website Development and Design Capstone (University of London, Goldsmiths, University of London)": {
+        "link": "https://coursera.org/learn/responsive-web-design-capstone"
+    },
+    "Reviews & Metrics for Software Improvements (University of Alberta)": {
+        "link": "https://coursera.org/learn/reviews-and-metrics-for-software-improvements"
+    },
+    "Roadmap to Success in Digital Manufacturing & Design (University at Buffalo, The State University of New York)": {
+        "link": "https://coursera.org/learn/roadmap-success-digital-manufacturing-design"
+    },
+    "Robotics: Aerial Robotics (University of Pennsylvania)": {
+        "link": "https://coursera.org/learn/robotics-flight"
+    },
+    "Robotics: Capstone (University of Pennsylvania)": {
+        "link": "https://coursera.org/learn/robotics-capstone"
+    },
+    "Robotics: Computational Motion Planning (University of Pennsylvania)": {
+        "link": "https://coursera.org/learn/robotics-motion-planning"
+    },
+    "Robotics: Estimation and Learning (University of Pennsylvania)": {
+        "link": "https://coursera.org/learn/robotics-learning"
+    },
+    "Robotics: Mobility (University of Pennsylvania)": {
+        "link": "https://coursera.org/learn/robotics-mobility"
+    },
+    "Robotics: Perception (University of Pennsylvania)": {
+        "link": "https://coursera.org/learn/robotics-perception"
+    },
+    "RobÃ³tica (Universidad Nacional AutÃ³noma de MÃ©xico)": {
+        "link": "https://coursera.org/learn/robotica-inicial"
+    },
+    "Ruby on Rails Web Services and Integration with MongoDB (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/ruby-on-rails-web-services-mongodb"
+    },
+    "SEL Capstone (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/sel-capstone"
+    },
+    "SQL for Data Science (University of California, Davis)": {
+        "link": "https://coursera.org/learn/sql-for-data-science"
+    },
+    "SQL for Data Science Capstone Project (University of California, Davis)": {
+        "link": "https://coursera.org/learn/sql-data-science-capstone"
+    },
+    "SRS Documents: Requirements and Diagrammatic Notations (University of Colorado System)": {
+        "link": "https://coursera.org/learn/srs-documents-requirements"
+    },
+    "Safety in the Utility Industry (University at Buffalo, The State University of New York)": {
+        "link": "https://coursera.org/learn/safety-utility-industry"
+    },
+    "Sample-based Learning Methods (University of Alberta, Alberta Machine Intelligence Institute)": {
+        "link": "https://coursera.org/learn/sample-based-learning-methods"
+    },
+    "Scalable Machine Learning on Big Data using Apache Spark (IBM)": {
+        "link": "https://coursera.org/learn/machine-learning-big-data-apache-spark"
+    },
+    "Secure Networked System with Firewall and IDS (University of Colorado System)": {
+        "link": "https://coursera.org/learn/secure-networked-system-with-firewall-ids"
+    },
+    "Securing and Integrating Components of your Application (Google Cloud)": {
+        "link": "https://coursera.org/learn/securing-integrating-components-app"
+    },
+    "Security and Privacy for Big Data - Part 1 (EIT Digital )": {
+        "link": "https://coursera.org/learn/security-privacy-big-data"
+    },
+    "Security and Privacy for Big Data - Part 2 (EIT Digital )": {
+        "link": "https://coursera.org/learn/security-privacy-big-data-protection"
+    },
+    "Security and Privacy in TOR Network (University of Colorado System)": {
+        "link": "https://coursera.org/learn/security-and-privacy-in-tor-network"
+    },
+    "Semiconductor Physics (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/semiconductor-physics"
+    },
+    "Sensor Manufacturing and Process Control (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/sensor-manufacturing-process-control"
+    },
+    "Sensors and Sensor Circuit Design (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/sensors-circuit-interface"
+    },
+    "Sequence Models (deeplearning.ai)": {
+        "link": "https://coursera.org/learn/nlp-sequence-models"
+    },
+    "Sequence Models for Time Series and Natural Language Processing (Google Cloud)": {
+        "link": "https://coursera.org/learn/sequence-models-tensorflow-gcp"
+    },
+    "Sequences, Time Series and Prediction (deeplearning.ai)": {
+        "link": "https://coursera.org/learn/tensorflow-sequences-time-series-and-prediction"
+    },
+    "Server-side Development with NodeJS, Express and MongoDB (The Hong Kong University of Science and Technology)": {
+        "link": "https://coursera.org/learn/server-side-nodejs"
+    },
+    "Serverless Data Analysis with Google BigQuery and Cloud Dataflow (Google Cloud)": {
+        "link": "https://coursera.org/learn/serverless-data-analysis-bigquery-cloud-dataflow-gcp"
+    },
+    "Serverless Machine Learning with Tensorflow on Google Cloud Platform (Google Cloud)": {
+        "link": "https://coursera.org/learn/serverless-machine-learning-gcp"
+    },
+    "Service-Oriented Architecture (University of Alberta)": {
+        "link": "https://coursera.org/learn/service-oriented-architecture"
+    },
+    "Shortest Paths Revisited, NP-Complete Problems and What To Do About Them (Stanford University)": {
+        "link": "https://coursera.org/learn/algorithms-npcomplete"
+    },
+    "Silicon Thin Film Solar Cells (Ãcole Polytechnique)": {
+        "link": "https://coursera.org/learn/silicon-thin-film-solar-cells"
+    },
+    "Simulation and modeling of natural processes (University of Geneva)": {
+        "link": "https://coursera.org/learn/modeling-simulation-natural-processes"
+    },
+    "Simulation, Algorithm Analysis, and Pointers (University of Colorado System)": {
+        "link": "https://coursera.org/learn/simulation-algorithm-analysis-pointers"
+    },
+    "Single Variable Calculus (University of Pennsylvania)": {
+        "link": "https://coursera.org/learn/discrete-calculus"
+    },
+    "Sistemas Digitales: De las puertas lÃ³gicas al procesador (Universitat AutÃ²noma de Barcelona)": {
+        "link": "https://coursera.org/learn/sistemas-digitales"
+    },
+    "Site Reliability Engineering: Measuring and Managing Reliability (Google Cloud)": {
+        "link": "https://coursera.org/learn/site-reliability-engineering-slos"
+    },
+    "Six Sigma Advanced Analyze Phase (University System of Georgia)": {
+        "link": "https://coursera.org/learn/six-sigma-analyze-advanced"
+    },
+    "Six Sigma Advanced Define and Measure Phases (University System of Georgia)": {
+        "link": "https://coursera.org/learn/six-sigma-define-measure-advanced"
+    },
+    "Six Sigma Advanced Improve and Control Phases (University System of Georgia)": {
+        "link": "https://coursera.org/learn/six-sigma-improve-control-advanced"
+    },
+    "Six Sigma Principles (University System of Georgia)": {
+        "link": "https://coursera.org/learn/six-sigma-principles"
+    },
+    "Six Sigma Tools for Analyze (University System of Georgia)": {
+        "link": "https://coursera.org/learn/six-sigma-analyze"
+    },
+    "Six Sigma Tools for Define and Measure (University System of Georgia)": {
+        "link": "https://coursera.org/learn/six-sigma-tools-define-measure"
+    },
+    "Six Sigma Tools for Improve and Control (University System of Georgia)": {
+        "link": "https://coursera.org/learn/six-sigma-improve-control"
+    },
+    "Six Sigma and the Organization (Advanced) (University System of Georgia)": {
+        "link": "https://coursera.org/learn/six-sigma-organization-advanced"
+    },
+    "Smart Analytics, Machine Learning, and AI on GCP (Google Cloud)": {
+        "link": "https://coursera.org/learn/smart-analytics-machine-learning-ai-gcp"
+    },
+    "Smart Cities â Management of Smart Urban Infrastructures (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/smart-cities"
+    },
+    "Smart Device & Mobile Emerging Technologies (Yonsei University)": {
+        "link": "https://coursera.org/learn/smart-device-mobile-emerging-technologies"
+    },
+    "Software Architecture (University of Alberta)": {
+        "link": "https://coursera.org/learn/software-architecture"
+    },
+    "Software Architecture for the Internet of Things (EIT Digital )": {
+        "link": "https://coursera.org/learn/iot-software-architecture"
+    },
+    "Software Defined Networking (The University of Chicago)": {
+        "link": "https://coursera.org/learn/sdn"
+    },
+    "Software Design Methods and Tools (University of Colorado System)": {
+        "link": "https://coursera.org/learn/software-design-methods-tools"
+    },
+    "Software Design Threats and Mitigations (University of Colorado System)": {
+        "link": "https://coursera.org/learn/software-design-threats-mitigations"
+    },
+    "Software Design as an Abstraction (University of Colorado System)": {
+        "link": "https://coursera.org/learn/software-design-abstraction"
+    },
+    "Software Design as an Element of the Software Development Lifecycle (University of Colorado System)": {
+        "link": "https://coursera.org/learn/software-design-development-life-cycle"
+    },
+    "Software Development Processes and Methodologies (University of Minnesota)": {
+        "link": "https://coursera.org/learn/software-processes"
+    },
+    "Software Processes and Agile Practices (University of Alberta)": {
+        "link": "https://coursera.org/learn/software-processes-and-agile-practices"
+    },
+    "Software Product Management Capstone (University of Alberta)": {
+        "link": "https://coursera.org/learn/software-product-management-capstone"
+    },
+    "Software Requirements Prioritization: Risk Analysis (University of Colorado System)": {
+        "link": "https://coursera.org/learn/software-requirements-prioritization"
+    },
+    "Software Security (University of Maryland, College Park)": {
+        "link": "https://coursera.org/learn/software-security"
+    },
+    "Solar Energy Basics (The State University of New York)": {
+        "link": "https://coursera.org/learn/solar-energy-basics"
+    },
+    "Solving Algorithms for Discrete Optimization (The University of Melbourne, The Chinese University of Hong Kong)": {
+        "link": "https://coursera.org/learn/solving-algorithms-discrete-optimization"
+    },
+    "Solving Complex Problems Capstone (Macquarie University)": {
+        "link": "https://coursera.org/learn/solving-complex-problems"
+    },
+    "Spacecraft Dynamics Capstone: Mars Mission (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/capstone-mars-mission"
+    },
+    "Spatial Analysis and Satellite Imagery in a GIS (University of Toronto)": {
+        "link": "https://coursera.org/learn/spatial-analysis-satellite-imagery-in-a-gis"
+    },
+    "Spatial Data Science and Applications (Yonsei University)": {
+        "link": "https://coursera.org/learn/spatial-data-science"
+    },
+    "Sports and Building Aerodynamics (Eindhoven University of Technology)": {
+        "link": "https://coursera.org/learn/sports-building-aerodynamics"
+    },
+    "Standardisation & Technology (EIT Digital )": {
+        "link": "https://coursera.org/learn/standardisation"
+    },
+    "State Estimation and Localization for Self-Driving Cars (University of Toronto)": {
+        "link": "https://coursera.org/learn/state-estimation-localization-self-driving-cars"
+    },
+    "Statistical Inference (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/statistical-inference"
+    },
+    "Statistical Mechanics: Algorithms and Computations (Ãcole normale supÃ©rieure)": {
+        "link": "https://coursera.org/learn/statistical-mechanics"
+    },
+    "Statistical Molecular Thermodynamics (University of Minnesota)": {
+        "link": "https://coursera.org/learn/statistical-thermodynamics"
+    },
+    "Statistical Thermodynamics: Molecules to Machines (Carnegie Mellon University)": {
+        "link": "https://coursera.org/learn/statistical-thermodynamics-cm"
+    },
+    "Statistics for Genomic Data Science (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/statistical-genomics"
+    },
+    "Statistics with SAS (SAS)": {
+        "link": "https://coursera.org/learn/sas-statistics"
+    },
+    "Stochastic processes (National Research University Higher School of Economics)": {
+        "link": "https://coursera.org/learn/stochasticprocesses"
+    },
+    "Structural Equation Model and its Applications | ç»ææ¹ç¨æ¨¡ååå¶åºç¨ (ç²¤è¯­) (The Chinese University of Hong Kong)": {
+        "link": "https://coursera.org/learn/structural-equation-model-cantonese"
+    },
+    "Structuring Machine Learning Projects (deeplearning.ai)": {
+        "link": "https://coursera.org/learn/machine-learning-projects"
+    },
+    "Supply Chain Analytics (Rutgers the State University of New Jersey)": {
+        "link": "https://coursera.org/learn/supply-chain-analytics"
+    },
+    "Supply Chain Analytics Essentials (Rutgers the State University of New Jersey)": {
+        "link": "https://coursera.org/learn/supply-chain-analytics-essentials"
+    },
+    "Supply Chain Logistics (Rutgers the State University of New Jersey)": {
+        "link": "https://coursera.org/learn/supply-chain-logistics"
+    },
+    "Supply Chain Management Strategy (Rutgers the State University of New Jersey)": {
+        "link": "https://coursera.org/learn/supply-chain-management-strategy"
+    },
+    "Supply Chain Management: A Learning Perspective (Korea Advanced Institute of Science and Technology(KAIST))": {
+        "link": "https://coursera.org/learn/supply-chain-management"
+    },
+    "Supply Chain Operations (Rutgers the State University of New Jersey)": {
+        "link": "https://coursera.org/learn/operations"
+    },
+    "Supply Chain Planning (Rutgers the State University of New Jersey)": {
+        "link": "https://coursera.org/learn/planning"
+    },
+    "Supply Chain Principles (Georgia Institute of Technology)": {
+        "link": "https://coursera.org/learn/supply-chain-principles"
+    },
+    "Supply Chain Sourcing (Rutgers the State University of New Jersey)": {
+        "link": "https://coursera.org/learn/sourcing"
+    },
+    "Surveillance Systems: Analysis, Dissemination, and Special Systems (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/epidemiology-surveillance-systems-analysis"
+    },
+    "Surveillance Systems: The Building Blocks (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/epidemiology-surveillance-systems"
+    },
+    "Sustainability of Social-Ecological Systems: the Nexus between Water, Energy and Food (Universitat AutÃ²noma de Barcelona)": {
+        "link": "https://coursera.org/learn/sustainability-social-ecological-systems"
+    },
+    "Sustainable Food Production Through Livestock Health Management (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/livestock-farming"
+    },
+    "Symmetric Cryptography (University of Colorado System)": {
+        "link": "https://coursera.org/learn/symmetric-crypto"
+    },
+    "System Validation (2): Model process behaviour (EIT Digital )": {
+        "link": "https://coursera.org/learn/system-validation-behavior"
+    },
+    "System Validation (3): Requirements by modal formulas (EIT Digital )": {
+        "link": "https://coursera.org/learn/system-validation-modal-formulas"
+    },
+    "System Validation (4): Modelling Software, Protocols, and other behaviour (EIT Digital )": {
+        "link": "https://coursera.org/learn/system-validation-software-protocols"
+    },
+    "System Validation: Automata and behavioural equivalences (EIT Digital )": {
+        "link": "https://coursera.org/learn/automata-system-validation"
+    },
+    "Systems Biology and Biotechnology Capstone (Icahn School of Medicine at Mount Sinai)": {
+        "link": "https://coursera.org/learn/systems-biology-capstone"
+    },
+    "Systems and Application Security ((ISC)Â²)": {
+        "link": "https://coursera.org/learn/systems-application-security-sscp"
+    },
+    "TCP/IP and Advanced Topics (University of Colorado System)": {
+        "link": "https://coursera.org/learn/tcp-ip-advanced"
+    },
+    "TDD â Desenvolvimento de Software Guiado por Testes (Instituto TecnolÃ³gico de AeronÃ¡utica)": {
+        "link": "https://coursera.org/learn/tdd-desenvolvimento-de-software-guiado-por-testes"
+    },
+    "TECH MeD: Transdisciplinary Education for Critical Hacks of Medical Devices (University of Florida)": {
+        "link": "https://coursera.org/learn/tech-med-medical-devices"
+    },
+    "Technical Support Fundamentals (Google)": {
+        "link": "https://coursera.org/learn/technical-support-fundamentals"
+    },
+    "Technical Writing (Moscow Institute of Physics and Technology)": {
+        "link": "https://coursera.org/learn/technical-writing"
+    },
+    "Text Mining and Analytics (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/text-mining"
+    },
+    "Text Retrieval and Search Engines (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/text-retrieval"
+    },
+    "The 3D Printing Revolution (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/3d-printing-revolution"
+    },
+    "The Arduino Platform and C Programming (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/arduino-platform"
+    },
+    "The Basics of Trauma Surgery (Technische UniversitÃ¤t MÃ¼nchen (TUM))": {
+        "link": "https://coursera.org/learn/trauma-surgery-basics"
+    },
+    "The Bits and Bytes of Computer Networking (Google)": {
+        "link": "https://coursera.org/learn/computer-networking"
+    },
+    "The Data Science of Health Informatics (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/the-data-science-of-health-informatics"
+    },
+    "The Development of Mobile Health Monitoring Systems (Saint Petersburg State University)": {
+        "link": "https://coursera.org/learn/mobile-health-monitoring-systems"
+    },
+    "The Finite Element Method for Problems in Physics (University of Michigan)": {
+        "link": "https://coursera.org/learn/finite-element-method"
+    },
+    "The Fundamentals of Computing Capstone Exam (Rice University)": {
+        "link": "https://coursera.org/learn/fundamentals-of-computing-capstone"
+    },
+    "The Impact of Technology (EIT Digital )": {
+        "link": "https://coursera.org/learn/impact-of-technology"
+    },
+    "The Introduction to Quantum Computing (Saint Petersburg State University)": {
+        "link": "https://coursera.org/learn/quantum-computing-algorithms"
+    },
+    "The Merkle Tree and Cryptocurrencies (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/merkle-cryptocurrencies"
+    },
+    "The Raspberry Pi Platform and Python Programming for the Raspberry Pi (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/raspberry-pi-platform"
+    },
+    "The Technology of Music Production (Berklee College of Music)": {
+        "link": "https://coursera.org/learn/technology-of-music-production"
+    },
+    "The Unix Workbench (Johns Hopkins University)": {
+        "link": "https://coursera.org/learn/unix"
+    },
+    "The hidden value â Lean in manufacturing and services (Ãcole des Ponts ParisTech, BCG)": {
+        "link": "https://coursera.org/learn/lean-manufacturing-services"
+    },
+    "Thermodynamique : applications (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/thermo-apps"
+    },
+    "Thermodynamique : fondements (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/thermo-base"
+    },
+    "Tinkering Fundamentals: Circuits (Exploratorium)": {
+        "link": "https://coursera.org/learn/tinkering-circuits"
+    },
+    "Tinkering Fundamentals: Motion and Mechanisms (Exploratorium)": {
+        "link": "https://coursera.org/learn/tinkering-motion-mechanisms"
+    },
+    "Toward the Future of iOS Development with Swift (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/iosswift"
+    },
+    "Transistor - Field Effect Transistor and Bipolar Junction Transistor (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/transistor-field-effect-transistor-bipolar-junction-transistor"
+    },
+    "Transmission electron microscopy for materials science (Ãcole Polytechnique FÃ©dÃ©rale de Lausanne)": {
+        "link": "https://coursera.org/learn/microscopy"
+    },
+    "Troubleshooting and Debugging Techniques (Google)": {
+        "link": "https://coursera.org/learn/troubleshooting-debugging-techniques"
+    },
+    "UI Design Capstone (University of Minnesota)": {
+        "link": "https://coursera.org/learn/ui-design-capstone"
+    },
+    "UX Research at Scale: Surveys, Analytics, Online Testing (University of Michigan)": {
+        "link": "https://coursera.org/learn/ux-research-at-scale"
+    },
+    "Understanding and Visualizing Data with Python (University of Michigan)": {
+        "link": "https://coursera.org/learn/understanding-visualization-data"
+    },
+    "Unity Services Implementation (Unity)": {
+        "link": "https://coursera.org/learn/unity-services-implementation"
+    },
+    "Unordered Data Structures (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/cs-fundamentals-3"
+    },
+    "Usable Security (University of Maryland, College Park)": {
+        "link": "https://coursera.org/learn/usable-security"
+    },
+    "User Experience: Research & Prototyping (University of California San Diego)": {
+        "link": "https://coursera.org/learn/user-research"
+    },
+    "User Research and Design (University of Minnesota)": {
+        "link": "https://coursera.org/learn/design-research"
+    },
+    "Using Data for Geographic Mapping and Forecasting in SAS Visual Analytics (SAS)": {
+        "link": "https://coursera.org/learn/using-data-geographic-mapping-sas-va"
+    },
+    "Using Databases with Python (University of Michigan)": {
+        "link": "https://coursera.org/learn/python-databases"
+    },
+    "Using Git for Distributed Development (The Linux Foundation)": {
+        "link": "https://coursera.org/learn/git-distributed-development"
+    },
+    "Using Machine Learning in Trading and Finance (New York Institute of Finance, Google Cloud)": {
+        "link": "https://coursera.org/learn/machine-learning-trading-finance"
+    },
+    "Using Python to Access Web Data (University of Michigan)": {
+        "link": "https://coursera.org/learn/python-network-data"
+    },
+    "Using Python to Interact with the Operating System (Google)": {
+        "link": "https://coursera.org/learn/python-operating-system"
+    },
+    "VLSI CAD Part I: Logic (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/vlsi-cad-logic"
+    },
+    "VLSI CAD Part II: Layout (University of Illinois at Urbana-Champaign)": {
+        "link": "https://coursera.org/learn/vlsi-cad-layout"
+    },
+    "VR and 360 Video Production (Google AR & VR)": {
+        "link": "https://coursera.org/learn/360-vr-video-production"
+    },
+    "Vector Calculus for Engineers (The Hong Kong University of Science and Technology)": {
+        "link": "https://coursera.org/learn/vector-calculus-engineers"
+    },
+    "Version Control with Git (Atlassian)": {
+        "link": "https://coursera.org/learn/version-control-with-git"
+    },
+    "Visual Elements of User Interface Design (California Institute of the Arts)": {
+        "link": "https://coursera.org/learn/visual-elements-user-interface-design"
+    },
+    "Visual Perception for Self-Driving Cars (University of Toronto)": {
+        "link": "https://coursera.org/learn/visual-perception-self-driving-cars"
+    },
+    "Water Resources Management and Policy (University of Geneva)": {
+        "link": "https://coursera.org/learn/water-management"
+    },
+    "Water Supply and Sanitation Policy in Developing Countries Part 1: Understanding Complex Problems (University of Manchester   )": {
+        "link": "https://coursera.org/learn/water"
+    },
+    "Water Supply and Sanitation Policy in Developing Countries Part 2: Developing Effective Interventions (University of Manchester   )": {
+        "link": "https://coursera.org/learn/water-part-2"
+    },
+    "Water in the Western United States (University of Colorado Boulder)": {
+        "link": "https://coursera.org/learn/water-united-states"
+    },
+    "Web Application Development with JavaScript and MongoDB (University of London, Goldsmiths, University of London)": {
+        "link": "https://coursera.org/learn/web-application-development"
+    },
+    "Web Application Development: Basic Concepts (University of New Mexico)": {
+        "link": "https://coursera.org/learn/web-app"
+    },
+    "Web Connectivity and Security in Embedded Systems (EIT Digital )": {
+        "link": "https://coursera.org/learn/iot-connectivity-security"
+    },
+    "Whole genome sequencing of bacterial genomes - tools and applications (Technical University of Denmark (DTU))": {
+        "link": "https://coursera.org/learn/wgs-bacteria"
+    },
+    "Wind Energy (Technical University of Denmark (DTU))": {
+        "link": "https://coursera.org/learn/wind-energy"
+    },
+    "Wind resources for renewable energies (Ãcole Polytechnique)": {
+        "link": "https://coursera.org/learn/wind-for-renewable-energies"
+    },
+    "Wireless Communications for Everybody (Yonsei University)": {
+        "link": "https://coursera.org/learn/wireless-communications"
+    },
+    "World Design for Video Games (California Institute of the Arts)": {
+        "link": "https://coursera.org/learn/video-game-world"
+    },
+    "Writing Skills for Engineering Leaders (Rice University)": {
+        "link": "https://coursera.org/learn/engineering-writing"
+    },
+    "Writing, Running, and Fixing Code in C (Duke University)": {
+        "link": "https://coursera.org/learn/writing-running-fixing-code"
+    },
+    "iOS App Development Basics (University of Toronto)": {
+        "link": "https://coursera.org/learn/ios-app-development-basics"
+    },
+    "iOS Project: Transreality Game (University of California, Irvine)": {
+        "link": "https://coursera.org/learn/transreality-gaming"
+    },
+    "idea 2 IMPACT: An Introduction to Translating Assistive Health Technologies and Other Products (University of Pittsburgh)": {
+        "link": "https://coursera.org/learn/idea-2-impact"
+    }
+}

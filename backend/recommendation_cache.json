@@ -1,0 +1,192 @@
+{
+    "Data Scientist": {
+        "CP": {
+            "FY": [
+                "Data Structures Using Python",
+                "Python Programming And Applications",
+                "Data Analysis",
+                "Mathematics And Statistics"
+            ],
+            "SY": [
+                "Data Science",
+                "Database Management System",
+                "Database Manangement And Data Mining",
+                "Data Structures"
+            ],
+            "TY": [
+                "Statistical Inference",
+                "Machine Learning",
+                "Deep Learning",
+                "Artificial Intelligence "
+            ],
+            "BTech": []
+        },
+        "EL": {
+            "FY": [],
+            "SY": [],
+            "TY": [
+                "Data Modeling And Forecasting With Strata",
+                "Golang For Concurrent Programming"
+            ],
+            "BTech": [
+                "Natural Language Processing",
+                "Reinforcement Learning",
+                "Business Intelligence And Analytics",
+                "Generative Ai And It'S Applications"
+            ]
+        },
+        "Coursera": [
+            "Statistical Inference (Johns Hopkins University)",
+            "Machine Learning (Stanford University)",
+            "Data Visualization (University Of Illinois At Urbana-Champaign)",
+            "Programming For Everybody (Getting Started With Python) (University Of Michigan)"
+        ],
+        "NPTEL": [
+            "Data Analytics With Python",
+            "Introduction To Machine Learning",
+            "Machine Learning For Engineering And Science Applications",
+            "Predictive Analytics - Regression And Classification"
+        ]
+    },
+    "Cognitive Science": {
+        "CP": {
+            "FY": [
+                "Cognitive Aptitude",
+                "Human Engineering",
+                "Computer Programing",
+                "Data Structures Using Python"
+            ],
+            "SY": [
+                "Data Science",
+                "Computer Organization And Architecture",
+                "Data Structures",
+                "Software Development Project-I"
+            ],
+            "TY": [
+                "Artificial Intelligence ",
+                "Machine Learning",
+                "Deep Learning",
+                "Operating System"
+            ],
+            "BTech": []
+        },
+        "EL": {
+            "FY": [],
+            "SY": [
+                "Data Intelligence",
+                "Design Patterns In Programming",
+                "Communication Foundations"
+            ],
+            "TY": [
+                "Human Machine Interaction",
+                "Problem Solving Techniques",
+                "Critical Thinking"
+            ],
+            "BTech": [
+                "Natural Language Processing",
+                "Human Computer Interaction",
+                "Reinforcement Learning",
+                "Generative Ai And It'S Applications"
+            ]
+        },
+        "Coursera": [
+            "Computational Neuroscience (University Of Washington)",
+            "Natural Language Processing (National Research University Higher School Of Economics)",
+            "Natural Language Processing In Tensorflow (Deeplearning.Ai)",
+            "Introduction To Neurohacking In R (Johns Hopkins University)"
+        ],
+        "NPTEL": [
+            "Introduction To Cognitive Psychology",
+            "Social Behavior And The Brain: An Introduction To Social Neuroscience",
+            "Affective Computing",
+            "Bilingualism: A Cognitive And Psycholinguistic Perspective"
+        ]
+    },
+    "HR Manager": {
+        "CP": {
+            "FY": [
+                "Professional Development-1",
+                "General Proficiency And Professional Development",
+                "Soft Skills",
+                "Cognitive Aptitude"
+            ],
+            "SY": [],
+            "TY": [],
+            "BTech": [
+                "Professional Development 1"
+            ]
+        },
+        "EL": {
+            "FY": [],
+            "SY": [
+                "Communication Foundations"
+            ],
+            "TY": [],
+            "BTech": [
+                "Project Management"
+            ]
+        },
+        "Coursera": [
+            "Project Management",
+            "Human-Centered Design: An Introduction",
+            "Operations Management: Analysis And Improvement Methods",
+            "Interpersonal Communication For Engineering Leaders"
+        ],
+        "NPTEL": [
+            "Advances In Strategic Human Resource Management (Hrm)",
+            "Managing Change In Organizations",
+            "Project Management",
+            "Consumer Behaviour"
+        ]
+    },
+    "Data Science": {
+        "CP": {
+            "FY": [
+                "Data Structures Using Python",
+                "Python Programming And Applications",
+                "Data Analysis",
+                "Mathematics And Statistics"
+            ],
+            "SY": [
+                "Data Science",
+                "Database Management System",
+                "Database Manangement And Data Mining",
+                "Data Structures"
+            ],
+            "TY": [
+                "Machine Learning",
+                "Statistical Inference",
+                "Deep Learning",
+                "Artificial Intelligence "
+            ],
+            "BTech": []
+        },
+        "EL": {
+            "FY": [],
+            "SY": [],
+            "TY": [
+                "Data Modeling And Forecasting With Strata",
+                "Golang For Concurrent Programming",
+                "Problem Solving Techniques"
+            ],
+            "BTech": [
+                "Natural Language Processing",
+                "Reinforcement Learning",
+                "Business Intelligence And Analytics",
+                "Ai/Ml Credit Program"
+            ]
+        },
+        "Coursera": [
+            "Statistical Inference (Johns Hopkins University)",
+            "Machine Learning (Stanford University)",
+            "Machine Learning With Python (Ibm)",
+            "Data Management And Visualization (Wesleyan University)"
+        ],
+        "NPTEL": [
+            "Data Analytics With Python",
+            "Introduction To Machine Learning",
+            "Machine Learning For Engineering And Science Applications",
+            "Essentials Of Data Science With R Software-1: Probability And Statistical Inference"
+        ]
+    }
+}

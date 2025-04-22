@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat with Bot</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 50px;
+            background-color: #f4f4f9;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        .dropdown {
+            margin-bottom: 20px;
+        }
+        .chat-box {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border-radius: 5px;
+            max-height: 300px;
+            overflow-y: auto;
+        }
+        textarea {
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+            margin-bottom: 20px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        .relevant-courses {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #e9f7e9;
+            border-radius: 5px;
+        }
+    </style>
+    <script>
+        function fetchYears() {
+            const branch = document.getElementById('branch').value;
+            const yearDropdown = document.getElementById('year');
+            yearDropdown.innerHTML = ''; // Clear previous options
+
+            if (!branch) return;
+
+            fetch('/get_years', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ branch: branch })
+            })
+            .then(response => response.json())
+            .then(years => {
+                years.forEach(year => {
+                    const option = document.createElement('option');
+                    option.value = year;
+                    option.textContent = year;
+                    yearDropdown.appendChild(option);
+                });
+            });
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <h1>Chat with the Bot</h1>
+
+        <form method="POST" action="/get_response">
+            <div class="dropdown">
+                <label for="branch">Select Branch:</label>
+                <select id="branch" name="branch" onchange="fetchYears()" required>
+                    <option value="">--Select Branch--</option>
+                    {% for branch in branches %}
+                        <option value="{{ branch }}">{{ branch }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="dropdown">
+                <label for="year">Select Year:</label>
+                <select id="year" name="year" required>
+                    <option value="">--Select Year--</option>
+                </select>
+            </div>
+
+            <textarea name="message" rows="4" placeholder="Type your message here..." required></textarea>
+            <button type="submit">Submit</button>
+        </form>
+
+        {% if user_message %}
+            <div class="chat-box" id="chat-box">
+                <div class="user-message">User: {{ user_message }}</div>
+                <div class="bot-message">Bot: {{ bot_response }}</div>
+            </div>
+        {% endif %}
+
+        {% if relevant_courses %}
+            <div class="relevant-courses">
+                <h3>Relevant Courses:</h3>
+                <p>{{ relevant_courses }}</p>
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html>
